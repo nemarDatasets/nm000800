@@ -2,7 +2,7 @@
 
 [![Paper DOI](https://img.shields.io/badge/Paper%20DOI-10.1016%2Fj.cmpb.2025.108863-blue)](https://doi.org/10.1016/j.cmpb.2025.108863)
 
-NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). Please cite the original release.
+BIDS-NIRS conversion of a public fNIRS data release (BIDS 1.10, SNIRF). Please cite the original release.
 
 ## Original description (repository metadata, shortened)
 
@@ -38,7 +38,7 @@ Varandas, Rui, Silveira, Inês, Gamboa, Hugo. "Cognitive Fatigue". https://figsh
 
 - Recordings converted: 10 of 10 selected (table files in the release); subjects: 10; total duration: 11.561 h.
 - fNIRS recording files found by the census, by format: {'table': 10}. Only the table files were converted.
-- Other files in the release, not converted (file type: count, from the census inventory): {'csv': 31, 'ds_store': 1}. They stay available from the source repository.
+- Other files in the release were not converted and remain documented in the source inventory.
 - Tasks (BIDS task labels): cognitivefatigue.
 - BIDS channel types in the converted files (channel count over all runs): {'NIRSCWAMPLITUDE': 40}. channels.tsv units are n/a unless the SNIRF file states a dataUnit.
 
@@ -105,11 +105,12 @@ Varandas, Rui, Silveira, Inês, Gamboa, Hugo. "Cognitive Fatigue". https://figsh
 
 ## Directory layout
 
-- `sub-01/` .. `sub-10/` (`10` subjects): Each subject directory contains `nirs/` with `2` runs (`20` SNIRF recordings total), `*_nirs.json`, `*_channels.tsv`, `*_events.tsv`, `*_optodes.tsv`, and `*_coordsystem.json`.
+- `sub-01/` .. `sub-10/` (`10` subjects): Each subject directory contains `nirs/` with `1` run (`10` SNIRF recordings total), `4` channels per recording (`4` channels per run; `40` channels across all runs), sampled at `100 Hz`, plus `*_nirs.json`, `*_channels.tsv`, `*_events.tsv`, `*_optodes.tsv`, and `*_coordsystem.json`.
 - `participants.tsv`, `participants.json`: Participant demographics (`participant_id`, `age`, `sex`) for all `10` subjects.
 - `derivatives/neuralreport/`: 4-file NeuralReport QC summary.
 - `sourcedata/`: Source release files, manifest, and licence notes.
 - `code/`: Conversion scripts and QC outputs.
+- `LICENSE`: Official CC-BY-4.0 licence text.
 - `dataset_description.json`, `CHANGES`, `README.md`: Root BIDS metadata.
 
 

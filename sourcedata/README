@@ -1,10 +1,10 @@
-# sourcedata of this NEMAR copy
+# sourcedata included with this NEMAR deposit
 
 ## figshare_28188143/: the original release (metadata and manifests retained; see notes below)
 
 - Source: figshare figshare:28188143, DOI https://doi.org/10.6084/m9.figshare.28188143.v3, URL https://figshare.com/articles/dataset/Cognitive_Fatigue/28188143
 - Title (repository metadata): Cognitive Fatigue
-- Retrieved: 2026-11-03T23:38:29Z by the fNIRS census downloader (files fetched from the repository API; the repository checksum of each file was checked at download where the repository publishes one).
+- Retrieved: 2026-11 by the fNIRS census downloader (files fetched from the repository API; the repository checksum of each file was checked at download where the repository publishes one).
 - Licence stated by the source: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode); see LICENCE-source.txt.
 - Files: 132 of 142 original files (1,522,231,060 of 3,198,771,591 bytes), same relative paths as released. Archives are kept as released (not unpacked).
 - Checksums: figshare_28188143/MANIFEST.tsv lists path, bytes, sha256 and md5 of every included file and the repository checksum (match / n/a when the repository publishes none). Repository checksum checks: {"repo_checksum_md5_match": 142}.
@@ -23,4 +23,4 @@ Every original file was screened (archives and office files member by member, HD
 
 ## Updates in this release
 
-- Updated wording to reflect that sourcedata/figshare_28188143/.DS_Store and 10 privacy-screened files listed in EXCLUDED.tsv are omitted from sourcedata/.
+- Updated wording to reflect that the Finder metadata file and 10 privacy-screened files listed in EXCLUDED.tsv are omitted from sourcedata/.
