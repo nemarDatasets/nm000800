@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Cognitive Fatigue (Varandas et al., 2025)",
-  "description": "This dataset contains wearable fNIRS recordings from 10 participants performing tasks designed to induce cognitive fatigue, including an ECG lesson, Corsi block-tapping and concentration tasks. Signals were acquired with two PLUX biosignalsplux sensors (red 660 nm and infrared 860 nm light intensity, AF7/AF8 sites) at 100 Hz, totaling about 11.6 hours. The data are a BIDS-NIRS (SNIRF) conversion of the public figshare release associated with the Cognitive Lab dataset study.",
-  "methods_description": "Physiological signals were recorded with two biosignalsplux devices (PLUX Wireless Biosignals, Lisbon) at 100 Hz sampling frequency. The fNIRS sensors measured raw red (660 nm) and infrared (860 nm) light intensity at two frontal sites (AF7, AF8). Participants performed tasks inducing cognitive fatigue. Raw tables were converted to SNIRF continuous-wave amplitude channels without filtering or resampling.",
+  "description": "This dataset contains wearable two-channel fNIRS recordings from 10 participants performing tasks designed to induce cognitive fatigue, including an ECG lesson, Corsi block-tapping and concentration tasks. Signals were acquired with biosignalsplux (PLUX) devices at 100 Hz and red (660 nm) and infrared (860 nm) light intensity was recorded at two forehead sites (AF7/AF8). The data are a BIDS-NIRS (SNIRF) conversion of the public Cognitive Lab release, which supports research on cognitive fatigue detection.",
+  "methods_description": "Physiological signals were recorded with two biosignalsplux devices (PLUX Wireless Biosignals, Lisbon) at 100 Hz with 16-bit resolution (24-bit for fNIRS). The wearable fNIRS sensor recorded raw red and infrared light intensity at two sites (AF7, AF8) while participants performed tasks inducing cognitive fatigue. Source tables were converted to SNIRF as CW amplitude channels without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -33,13 +33,10 @@
     {
       "term": "Spectroscopy, Near-Infrared",
       "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
       "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     },
     {
-      "term": "Mental Fatigue",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D005222"
+      "term": "BIDS-NIRS"
     }
   ],
   "related_identifiers": [
@@ -95,5 +92,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "f9f51483d6f00197eab9beae654227f5fccb102a6306d8bbfe04106fb0cb40f1"
+  "source_hash": "3b7979964c039b907965c94a292fd6aaa035e41502a03b06c0db1c09f6c41627"
 }
