@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Cognitive Fatigue (Varandas et al., 2025)",
-  "description": "This dataset contains wearable two-channel fNIRS recordings from 10 participants performing tasks designed to induce cognitive fatigue, including an ECG lesson, Corsi block-tapping and concentration tasks. Signals were acquired with biosignalsplux (PLUX) devices at 100 Hz and red (660 nm) and infrared (860 nm) light intensity was recorded at two forehead sites (AF7/AF8). The data are a BIDS-NIRS (SNIRF) conversion of the public Cognitive Lab release, which supports research on cognitive fatigue detection.",
-  "methods_description": "Physiological signals were recorded with two biosignalsplux devices (PLUX Wireless Biosignals, Lisbon) at 100 Hz with 16-bit resolution (24-bit for fNIRS). The wearable fNIRS sensor recorded raw red and infrared light intensity at two sites (AF7, AF8) while participants performed tasks inducing cognitive fatigue. Source tables were converted to SNIRF as CW amplitude channels without filtering or resampling.",
+  "description": "BIDS-NIRS conversion of a public fNIRS release from the Cognitive Lab study, recorded from 10 participants with a wearable two-channel biosignalsplux fNIRS sensor (red 660 nm and infrared 860 nm, 100 Hz). Participants performed tasks designed to induce cognitive fatigue, including an ECG lesson, Corsi block-tapping and concentration tasks. The dataset provides raw continuous-wave amplitude data in SNIRF format for studying cognitive fatigue detection.",
+  "methods_description": "Physiological signals were recorded with two biosignalsplux devices (PLUX Wireless Biosignals, Lisbon) at 100 Hz, with 16-bit resolution (24-bit for fNIRS). The fNIRS sensors measured red and infrared light intensity at sites labelled AF7 and AF8. The source tables were converted to SNIRF 1.1 continuous-wave amplitude channels without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -28,15 +28,15 @@
       "term": "wearable sensors"
     },
     {
+      "term": "SNIRF"
+    },
+    {
       "term": "biosignals"
     },
     {
       "term": "Spectroscopy, Near-Infrared",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
-    },
-    {
-      "term": "BIDS-NIRS"
     }
   ],
   "related_identifiers": [
@@ -92,5 +92,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "3b7979964c039b907965c94a292fd6aaa035e41502a03b06c0db1c09f6c41627"
+  "source_hash": "474aaace9f0faea2c4f614471d5fa776e06b3c6b186b5b8e60e18da84ab09de1"
 }
