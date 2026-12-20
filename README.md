@@ -111,3 +111,8 @@ Varandas, Rui, Silveira, Inês, Gamboa, Hugo. "Cognitive Fatigue". https://figsh
 - `sourcedata/`: Source release files, manifest, and licence notes.
 - `code/`: Conversion scripts and QC outputs.
 - `dataset_description.json`, `CHANGES`, `README.md`: Root BIDS metadata.
+
+
+## Sourcedata contents
+
+- `sourcedata/` contains 135 files (`sourcedata/figshare_28188143/` raw multimodal text/CSV/JSON files for all 10 participants, plus `sourcedata/README` and `sourcedata/LICENCE-source.txt`) preserved alongside the BIDS-NIRS recordings.

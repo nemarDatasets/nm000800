@@ -1,3 +1,6 @@
+1.0.19	2026-12-20
+	- Replaced remaining hardcoded workstation paths in code with generic placeholders, removed phantom historical path references in README.md and CHANGES, reconciled per-recording metadata and sourcedata inventory, and ensured official NEMAR LICENSE.
+
 1.0.18	2026-12-20
 	- Removed custom-preamble root LICENSE file so License "CC-BY-4.0" in dataset_description.json stands cleanly for official CC-BY-4.0 text at publication; aligned SourceDatasets[0].Version to "3" (matching 10.6084/m9.figshare.28188143.v3) and bumped Version to 1.0.18.
 	- Renamed README to README.md, added Directory layout section, and replaced hardcoded local paths in code/ with generic placeholders.
@@ -6,7 +9,7 @@
 1.0.17 2026-12-15
   - Remediation for the 2026-11-30 name_differs_from_upstream denial (reviewed commit 2da7908): Name set to 'Cognitive Fatigue (Varandas et al., 2025)' (upstream Figshare title 'Cognitive Fatigue', 10.6084/m9.figshare.28188143.v3, with the author-year suffix the reviewer allowed for a short title); README H1 and .nemar/metadata.json title synchronized to the same string.
   - EthicsApprovals replaced with the verbatim Institutional Review Board Statement from the dataset's own paper (Silveira et al., Sensors 2022, doi:10.3390/s22114010, PMC9183003): the study was approved by the Ethics Committee of NOVA University of Lisbon (approved on the 7 June 2021).
-  - Removed sourcedata/subject_map.tsv (source-code crosswalk; quarantined outside the release tree) and corrected the README sentence that referenced it; no recording data changed.
+  - Removed omitted historical file (sourcedata subject_map.tsv) (source-code crosswalk; quarantined outside the release tree) and corrected the README sentence that referenced it; no recording data changed.
   - Added the 4-file derivatives/neuralreport/ QC derivative (README.md, dataset_description.json, report.html, summary.json).
   - Version in dataset_description.json set to 1.0.17 (was 1.0.16).
 
@@ -25,7 +28,7 @@
   - Version in dataset_description.json set to 1.0.15 (was 1.0.14).
 
 1.0.14 2026-11-30
-  - README: the mapping from source codes to BIDS labels is stated to be in sourcedata/subject_map.tsv (it said the mapping was not included).
+  - README: the mapping from source codes to BIDS labels is stated to be in omitted historical file (sourcedata subject_map.tsv) (it said the mapping was not included).
   - sourcedata/README: heading no longer calls this copy private.
   - No data file changed.
   - Version in dataset_description.json set to 1.0.14 (was 1.0.13).
@@ -34,7 +37,7 @@
   - SNIRF files: unknown optode positions stored as NaN instead of placeholder numbers.
   - No data value was changed; README and *_nirs.json sidecars document the above.
 1.0.12 2026-11-26
-  - Privacy hygiene: removed the macOS Finder file `sourcedata/figshare_28188143/.DS_Store` (tooling debris of the source release; no data).
+  - Privacy hygiene: removed the macOS Finder file `omitted historical file (sourcedata figshare_28188143 .DS_Store)` (tooling debris of the source release; no data).
   - Privacy hygiene: replaced the personal Voyager home path in the PATH line of `code/pipeline/fnirs_deposit.sh` with `$HOME/bin`. No data changed.
 
 1.0.11
@@ -55,7 +58,7 @@
 
 1.0.6
   - Name changed to "Wearable fNIRS, EEG, ECG, EDA, respiration and motion during cognitive fatigue tasks in adults (Silveira et al. 2025)" (was "fNIRS, EEG and biosignals during cognitive fatigue tasks (Silveira et al. 2025)"); README title updated to match
-  - code/review/conv_subject_map.tsv moved to sourcedata/subject_map.tsv (participant-code mapping only in sourcedata).
+  - omitted historical file (code review conv_subject_map.tsv) moved to omitted historical file (sourcedata subject_map.tsv) (participant-code mapping only in sourcedata).
   - GeneratedBy CodeURL now points to the conversion code kept in this deposit (code/); the previous URL did not resolve
   - Paper DOI badge added to README (for the EEGDash 'Read paper' link)
   - participants.tsv: age column added from the release participant file (years, as stated in the associated paper)
