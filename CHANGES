@@ -1,3 +1,5 @@
+1.0.21	2026-12-20
+
 1.0.20	2026-12-20
 	- Reconciled the README directory layout with the 10 subjects, 10 one-run SNIRF recordings, 4 channels per recording, 100 Hz sampling rate, 135 sourcedata files, and included LICENSE.
 	- Scrubbed internal workstation paths, personal contact details, worker tags, and obsolete process wording from code, review notes, and change history; retained the paper-match record without a paper copy.
