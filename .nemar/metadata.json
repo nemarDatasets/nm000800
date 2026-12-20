@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Cognitive Fatigue (Varandas et al., 2025)",
-  "description": "This dataset contains wearable two-channel fNIRS recordings (660/860 nm, 100 Hz) from 10 participants performing tasks designed to induce cognitive fatigue, including an ECG lesson, Corsi block-tapping and concentration tasks. It is a BIDS-NIRS (SNIRF) conversion of the public Cognitive Lab release, which was collected with PLUX biosignalsplux devices. The data support research on cognitive fatigue detection and physiological signal analysis.",
-  "methods_description": "Physiological signals were recorded with two biosignalsplux devices (PLUX Wireless Biosignals, Lisbon) at 100 Hz, 16-bit resolution (24-bit for fNIRS). Two fNIRS sensors placed near AF7/AF8 recorded raw red (660 nm) and infrared (860 nm) light intensity while participants performed fatigue-inducing cognitive tasks. Raw intensities were converted unchanged to SNIRF continuous-wave amplitude channels.",
+  "description": "This dataset contains wearable fNIRS recordings from 10 participants performing tasks designed to induce cognitive fatigue, including an ECG lesson, Corsi block-tapping and concentration tasks. Signals were acquired with two PLUX biosignalsplux sensors (red 660 nm and infrared 860 nm light intensity, AF7/AF8 sites) at 100 Hz, totaling about 11.6 hours. The data are a BIDS-NIRS (SNIRF) conversion of the public figshare release associated with the Cognitive Lab dataset study.",
+  "methods_description": "Physiological signals were recorded with two biosignalsplux devices (PLUX Wireless Biosignals, Lisbon) at 100 Hz sampling frequency. The fNIRS sensors measured raw red (660 nm) and infrared (860 nm) light intensity at two frontal sites (AF7, AF8). Participants performed tasks inducing cognitive fatigue. Raw tables were converted to SNIRF continuous-wave amplitude channels without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -95,5 +95,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "5a31a9a1495c39b7e2afeeac8362f44eba8868fa5403bfd5be94200765c545ec"
+  "source_hash": "f9f51483d6f00197eab9beae654227f5fccb102a6306d8bbfe04106fb0cb40f1"
 }
