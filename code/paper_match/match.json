@@ -1,0 +1,318 @@
+{
+ "nm": "nm000800",
+ "written_utc": "2026-11-08T16:54:29Z",
+ "matched_against": {
+  "repo": "nemarDatasets/nm000800",
+  "branch": "main",
+  "sha": "2973f2b081fc73d0b28d2ac3a2adbd7c234d32e5",
+  "commit_date": "2026-11-05T16:17:02+00:00",
+  "commit_subject": "Update NEMAR metadata (pipeline: validated) [skip ci]",
+  "cloned_utc": "2026-11-08T15:27:19Z",
+  "method": "fresh git clone --depth 1 --filter=blob:limit=2m of main (text files only), read-only"
+ },
+ "document": {
+  "k": 0,
+  "doi": "10.1016/j.cmpb.2025.108863",
+  "title": "Cognitive Lab: A dataset of biosignals and HCI features for cognitive process investigation",
+  "source_kind": "Elsevier Article Retrieval API (TDM, matching only)",
+  "source_url": "https://api.elsevier.com/content/article/doi/10.1016/j.cmpb.2025.108863?view=FULL",
+  "indexed_text": "text/nm000800__0.txt",
+  "kind": "paper",
+  "first_author": "Inês Silveira",
+  "year": 2025,
+  "licence_of_this_copy": "tdm-only",
+  "plain_text": "text/nm000800.txt",
+  "meta": "text/nm000800.meta.json"
+ },
+ "association": {
+  "verdict": "confirmed",
+  "evidence": [
+   {
+    "what": "data statement",
+    "paper": "data descriptor of the Cognitive Lab datasets; deposit cites its DOI; the figshare record repeats its D2 text",
+    "deposit": "ReferencesAndLinks doi:10.6084/m9.figshare.28188143.v3 and doi:10.1016/j.cmpb.2025.108863",
+    "quote": "Dataset 2 includes data from 10 participants engaged in a digital lesson, complemented by Corsi block-tapping and concentration tasks, to evaluate cognitive fatigue.",
+    "location": "Methods:",
+    "source": "https://api.elsevier.com/content/article/doi/10.1016/j.cmpb.2025.108863?view=FULL [Elsevier Article Retrieval API (TDM, matching only); paper doi:10.1016/j.cmpb.2025.108863; Methods:, paragraph 50 of text/nm000800__0.txt]"
+   },
+   {
+    "what": "N",
+    "paper": "10 participants (D2)",
+    "deposit": "10 sub-* folders",
+    "quote": "A data sample of 10 volunteer participants (4 females) aged between 22 and 48 years old (M = 28.2, SD = 7.6) took part in this study.",
+    "location": "3. Materials and Methods > 3.2. Sample Description",
+    "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9183003/fullTextXML [Europe PMC fullTextXML; paper doi:10.3390/s22114010; 3. Materials and Methods > 3.2. Sample Description, paragraph 28 of text/nm000800__1.txt]"
+   },
+   {
+    "what": "task",
+    "paper": "ECG lesson, Corsi block-tapping and concentration tasks inducing cognitive fatigue",
+    "deposit": "TaskName cognitivefatigue",
+    "quote": "Then, the participants solved three repetitions of the Corsi-Block task and, finally, they solved the two repetitions of the concentration task.",
+    "location": "3. Materials and Methods > 3.3. Data Acquisition Procedure",
+    "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9183003/fullTextXML [Europe PMC fullTextXML; paper doi:10.3390/s22114010; 3. Materials and Methods > 3.3. Data Acquisition Procedure, paragraph 33 of text/nm000800__1.txt]"
+   },
+   {
+    "what": "device",
+    "paper": "biosignalsplux (PLUX) 2-channel fNIRS, 660/860 nm, 100 Hz, 2 cm",
+    "deposit": "100 Hz, 660/860 nominal, 2 src, 2 det, 2 pairs",
+    "quote": "using two biosignalsplux devices from PLUX Wireless Biosignals, Lisbon, Portugal, with a sampling frequency of 100 Hz and a resolution of 16 bits",
+    "location": "3. Materials and Methods > 3.1. Data Acquisition",
+    "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9183003/fullTextXML [Europe PMC fullTextXML; paper doi:10.3390/s22114010; 3. Materials and Methods > 3.1. Data Acquisition, paragraph 25 of text/nm000800__1.txt]"
+   },
+   {
+    "what": "authors",
+    "paper": "Silveira I., Varandas R., Gamboa H. et al. (CMPB 2025); Varandas R. et al. (Sensors 2022)",
+    "deposit": "Authors: Varandas, Rui; Silveira, Ines; Gamboa, Hugo"
+   },
+   {
+    "what": "dates",
+    "paper": "[withheld by the privacy screen]",
+    "deposit": "figshare v3 2025"
+   }
+  ],
+  "note": null
+ },
+ "fields": [
+  {
+   "fact": "device.make",
+   "deposit": null,
+   "paper": {
+    "value": "PLUX Wireless Biosignals",
+    "quote": "using two biosignalsplux devices from PLUX Wireless Biosignals, Lisbon, Portugal, with a sampling frequency of 100 Hz and a resolution of 16 bits",
+    "location": "3. Materials and Methods > 3.1. Data Acquisition",
+    "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9183003/fullTextXML [Europe PMC fullTextXML; paper doi:10.3390/s22114010; 3. Materials and Methods > 3.1. Data Acquisition, paragraph 25 of text/nm000800__1.txt]"
+   },
+   "verdict": "fill"
+  },
+  {
+   "fact": "device.model",
+   "deposit": null,
+   "paper": {
+    "value": "biosignalsplux (wearable 2-channel fNIRS sensor)",
+    "quote": "using two biosignalsplux devices from PLUX Wireless Biosignals, Lisbon, Portugal || Thus, we employed the 2-channel fNIRS around the F7 and F8 positions of the standard 10–20 system of the EEG.",
+    "location": "3. Materials and Methods > 3.1. Data Acquisition",
+    "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9183003/fullTextXML [Europe PMC fullTextXML; paper doi:10.3390/s22114010; 3. Materials and Methods > 3.1. Data Acquisition, paragraph 25 of text/nm000800__1.txt] ; https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9183003/fullTextXML [Europe PMC fullTextXML; paper doi:10.3390/s22114010; 3. Materials and Methods > 3.1. Data Acquisition, paragraph 26 of text/nm000800__1.txt]"
+   },
+   "verdict": "fill"
+  },
+  {
+   "fact": "device.sampling_rate_hz",
+   "deposit": {
+    "value": 100.0,
+    "file": "sub-01/nirs/sub-01_task-cognitivefatigue_nirs.json (SamplingFrequency; 1 distinct value(s) over 10 sidecars)"
+   },
+   "paper": {
+    "value": 100,
+    "quote": "using two biosignalsplux devices from PLUX Wireless Biosignals, Lisbon, Portugal, with a sampling frequency of 100 Hz and a resolution of 16 bits",
+    "location": "3. Materials and Methods > 3.1. Data Acquisition",
+    "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9183003/fullTextXML [Europe PMC fullTextXML; paper doi:10.3390/s22114010; 3. Materials and Methods > 3.1. Data Acquisition, paragraph 25 of text/nm000800__1.txt]"
+   },
+   "verdict": "agree"
+  },
+  {
+   "fact": "device.wavelengths_nm",
+   "deposit": {
+    "value": [
+     660,
+     860
+    ],
+    "file": "sub-01/nirs/sub-01_task-cognitivefatigue_channels.tsv (wavelength_nominal column)"
+   },
+   "paper": {
+    "value": [
+     660,
+     860
+    ],
+    "quote": "Given that the wavelengths of the emitters used in this work were 660 nm (λ1) and 860 nm (λ2)",
+    "location": "3. Materials and Methods > 3.4. Signal Processing",
+    "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9183003/fullTextXML [Europe PMC fullTextXML; paper doi:10.3390/s22114010; 3. Materials and Methods > 3.4. Signal Processing, paragraph 36 of text/nm000800__1.txt]"
+   },
+   "verdict": "agree"
+  },
+  {
+   "fact": "placement.sd_distance_mm",
+   "deposit": null,
+   "paper": {
+    "value": 20,
+    "quote": "There, d represents the emitter-detector distance, which in this case is 2 cm",
+    "location": "3. Materials and Methods > 3.4. Signal Processing",
+    "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9183003/fullTextXML [Europe PMC fullTextXML; paper doi:10.3390/s22114010; 3. Materials and Methods > 3.4. Signal Processing, paragraph 35 of text/nm000800__1.txt]"
+   },
+   "verdict": "fill"
+  },
+  {
+   "fact": "placement.n_channels",
+   "deposit": {
+    "value": 2,
+    "file": "sub-01/nirs/sub-01_task-cognitivefatigue_channels.tsv and the other *_channels.tsv (distinct source-detector pairs per file)"
+   },
+   "paper": {
+    "value": 2,
+    "quote": "Thus, we employed the 2-channel fNIRS around the F7 and F8 positions of the standard 10–20 system of the EEG.",
+    "location": "3. Materials and Methods > 3.1. Data Acquisition",
+    "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9183003/fullTextXML [Europe PMC fullTextXML; paper doi:10.3390/s22114010; 3. Materials and Methods > 3.1. Data Acquisition, paragraph 26 of text/nm000800__1.txt]"
+   },
+   "verdict": "agree"
+  },
+  {
+   "fact": "placement.system",
+   "deposit": {
+    "value": "Other (n/a)",
+    "file": "sub-01/nirs/sub-01_coordsystem.json (NIRSCoordinateSystem / Units)"
+   },
+   "paper": {
+    "value": "10-20",
+    "quote": "Thus, we employed the 2-channel fNIRS around the F7 and F8 positions of the standard 10–20 system of the EEG.",
+    "location": "3. Materials and Methods > 3.1. Data Acquisition",
+    "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9183003/fullTextXML [Europe PMC fullTextXML; paper doi:10.3390/s22114010; 3. Materials and Methods > 3.1. Data Acquisition, paragraph 26 of text/nm000800__1.txt]"
+   },
+   "verdict": "fill"
+  },
+  {
+   "fact": "placement.anchors_10_20",
+   "deposit": null,
+   "paper": {
+    "value": [
+     "F7",
+     "F8"
+    ],
+    "quote": "Thus, we employed the 2-channel fNIRS around the F7 and F8 positions of the standard 10–20 system of the EEG.",
+    "location": "3. Materials and Methods > 3.1. Data Acquisition",
+    "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9183003/fullTextXML [Europe PMC fullTextXML; paper doi:10.3390/s22114010; 3. Materials and Methods > 3.1. Data Acquisition, paragraph 26 of text/nm000800__1.txt]"
+   },
+   "verdict": "fill"
+  },
+  {
+   "fact": "placement.regions",
+   "deposit": null,
+   "paper": {
+    "value": [
+     "dorsolateral prefrontal cortex"
+    ],
+    "quote": "EEG and fNIRS positioned around the F7 and F8 of the 10–20 system (dorsolateral prefrontal cortex is often used to assess CW and fatigue as well as cognitive states)",
+    "location": "record > description (Abstract)",
+    "source": "https://api.datacite.org/dois/10.6084%2Fm9.figshare.28188143.v3 [repository record (DataCite / repository API + attached release documents); paper doi:10.6084/m9.figshare.28188143.v3; record > description (Abstract), paragraph 4 of text/nm000800__9.txt]"
+   },
+   "verdict": "fill"
+  },
+  {
+   "fact": "participants.n",
+   "deposit": {
+    "value": 10,
+    "file": "sub-* folders (10); participants.tsv rows 10"
+   },
+   "paper": {
+    "value": 10,
+    "quote": "A data sample of 10 volunteer participants (4 females) aged between 22 and 48 years old (M = 28.2, SD = 7.6) took part in this study.",
+    "location": "3. Materials and Methods > 3.2. Sample Description",
+    "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9183003/fullTextXML [Europe PMC fullTextXML; paper doi:10.3390/s22114010; 3. Materials and Methods > 3.2. Sample Description, paragraph 28 of text/nm000800__1.txt]"
+   },
+   "verdict": "agree",
+   "note": "the figshare record adds that the data of one participant were omitted for insufficient acquisition duration"
+  },
+  {
+   "fact": "participants.age_mean",
+   "deposit": null,
+   "paper": {
+    "value": 28.2,
+    "quote": "A data sample of 10 volunteer participants (4 females) aged between 22 and 48 years old (M = 28.2, SD = 7.6) took part in this study.",
+    "location": "3. Materials and Methods > 3.2. Sample Description",
+    "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9183003/fullTextXML [Europe PMC fullTextXML; paper doi:10.3390/s22114010; 3. Materials and Methods > 3.2. Sample Description, paragraph 28 of text/nm000800__1.txt]"
+   },
+   "verdict": "fill"
+  },
+  {
+   "fact": "participants.age_sd",
+   "deposit": null,
+   "paper": {
+    "value": 7.6,
+    "quote": "A data sample of 10 volunteer participants (4 females) aged between 22 and 48 years old (M = 28.2, SD = 7.6) took part in this study.",
+    "location": "3. Materials and Methods > 3.2. Sample Description",
+    "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9183003/fullTextXML [Europe PMC fullTextXML; paper doi:10.3390/s22114010; 3. Materials and Methods > 3.2. Sample Description, paragraph 28 of text/nm000800__1.txt]"
+   },
+   "verdict": "fill"
+  },
+  {
+   "fact": "participants.age_range",
+   "deposit": null,
+   "paper": {
+    "value": [
+     22,
+     48
+    ],
+    "quote": "A data sample of 10 volunteer participants (4 females) aged between 22 and 48 years old (M = 28.2, SD = 7.6) took part in this study.",
+    "location": "3. Materials and Methods > 3.2. Sample Description",
+    "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9183003/fullTextXML [Europe PMC fullTextXML; paper doi:10.3390/s22114010; 3. Materials and Methods > 3.2. Sample Description, paragraph 28 of text/nm000800__1.txt]"
+   },
+   "verdict": "fill"
+  },
+  {
+   "fact": "participants.age_unit",
+   "deposit": null,
+   "paper": {
+    "value": "years",
+    "quote": "aged between 22 and 48 years old (M = 28.2, SD = 7.6)",
+    "location": "3. Materials and Methods > 3.2. Sample Description",
+    "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9183003/fullTextXML [Europe PMC fullTextXML; paper doi:10.3390/s22114010; 3. Materials and Methods > 3.2. Sample Description, paragraph 28 of text/nm000800__1.txt]"
+   },
+   "verdict": "fill"
+  },
+  {
+   "fact": "participants.population",
+   "deposit": null,
+   "paper": {
+    "value": "adults",
+    "quote": "A data sample of 10 volunteer participants (4 females) aged between 22 and 48 years old",
+    "location": "3. Materials and Methods > 3.2. Sample Description",
+    "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9183003/fullTextXML [Europe PMC fullTextXML; paper doi:10.3390/s22114010; 3. Materials and Methods > 3.2. Sample Description, paragraph 28 of text/nm000800__1.txt]"
+   },
+   "verdict": "fill"
+  }
+ ],
+ "ethics": {
+  "committee": {
+   "value": "Ethics Committee of NOVA University of Lisbon",
+   "quote": null,
+   "location": "back > Institutional Review Board Statement",
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9183003/fullTextXML [Europe PMC fullTextXML; paper doi:10.3390/s22114010; back > Institutional Review Board Statement, paragraph 66 of text/nm000800__1.txt]"
+  },
+  "protocol_number": null,
+  "consent": {
+   "value": "written informed consent before participation",
+   "quote": "Written informed consent was obtained before participating and all Ethical Procedures approved by the Ethics Committee of NOVA University of Lisbon were thoroughly followed.",
+   "location": "3. Materials and Methods > 3.2. Sample Description",
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9183003/fullTextXML [Europe PMC fullTextXML; paper doi:10.3390/s22114010; 3. Materials and Methods > 3.2. Sample Description, paragraph 28 of text/nm000800__1.txt]"
+  }
+ },
+ "name_check": {
+  "name": "fNIRS, EEG and biosignals during cognitive fatigue tasks (Silveira et al. 2025)",
+  "parsed": {
+   "surname": "Silveira",
+   "year": 2025
+  },
+  "document_first_author": "Inês Silveira",
+  "document_year": 2025,
+  "mismatches": []
+ },
+ "tdm_only_documents": {
+  "k": [
+   0
+  ],
+  "note": "text obtained through a publisher text-mining API: for matching only; the text is never shared; quotes from it are capped at 200 characters and carry tdm_only: true"
+ },
+ "_paperenrich": {
+  "written_by": "enrichment pipeline (paper/report match)",
+  "screen": "fnirs_bids.enrich.screen_generated (dataset forbidden tokens)",
+  "withheld_paths": [
+   "$.association.evidence[5].paper",
+   "$.ethics.committee.quote"
+  ],
+  "copy_licence": "tdm-only",
+  "quotes": "short (copy licence does not allow redistribution)",
+  "NIRSPlacementScheme_rule": {
+   "class": "descriptive",
+   "why": "custom/relative placement: short description from the placement facts"
+  },
+  "cap_rule": "no holder fact"
+ }
+}

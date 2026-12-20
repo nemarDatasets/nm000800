@@ -1,0 +1,49 @@
+{
+ "reader": "table",
+ "include_regex": "(^|/)D2_S\\d+_fNIRS\\.txt$",
+ "table": {
+  "kind": "csv",
+  "sep": " ",
+  "skiprows": 0,
+  "header": true,
+  "time_col": null,
+  "fs": 100,
+  "fs_source": "figshare 28188143 description ('2. Cognitive Fatigue'): \"the participants' physiological signals were monitored using two biosignalsplux devices from PLUX Wireless Biosignals, Lisbon, Portugal, with a sampling frequency of 100 Hz\"; same in the dataset paper (Sensors 2022, 10.3390/s22114010, PMC9183003): \"two biosignalsplux devices from PLUX Wireless Biosignals, Lisbon, Portugal, with a sampling frequency of 100 Hz and a resolution of 16 bits\"",
+  "columns": "^fNIRS_",
+  "kind_map": {
+   "raw:660": "^fNIRS_red_",
+   "raw:860": "^fNIRS_infrared_"
+  },
+  "kind_source": "column names fNIRS_red_<site> / fNIRS_infrared_<site> (raw light intensity per LED); wavelengths from the dataset paper (Sensors 2022, PMC9183003, Methods): \"Given that the wavelengths of the emitters used in this work were 660 nm (λ1) and 860 nm (λ2)\"; the paper's own data description (10 participants, digital lesson + Corsi-Block + concentration task) matches this release",
+  "pairs": [
+   [
+    1,
+    1
+   ],
+   [
+    1,
+    1
+   ],
+   [
+    2,
+    2
+   ],
+   [
+    2,
+    2
+   ]
+  ],
+  "layout_source": "header 'Timestamp fNIRS_red_AF7 fNIRS_infrared_AF7 fNIRS_red_AF8 fNIRS_infrared_AF8': two single-emitter/single-detector fNIRS sensors at AF7 (S1-D1) and AF8 (S2-D2); description: \"EEG and fNIRS positioned around the F7 and F8 of the 10-20 system\""
+ },
+ "subject_regex": "(?:^|/)D2_S(\\d+)_fNIRS\\.txt$",
+ "task": "cognitivefatigue",
+ "table_note": "PLUX biosignalsplux fNIRS export: space-separated text, header 'Timestamp fNIRS_red_AF7 fNIRS_infrared_AF7 fNIRS_red_AF8 fNIRS_infrared_AF8', one row per sample at 100 Hz; raw red (660 nm) and infrared (860 nm) light intensity of two sensors (AF7, AF8).",
+ "known_gaps": [
+  "Timestamp column is host Unix epoch time with repeated values; not used as the time vector (time = sample index / 100 Hz) and not converted (it encodes recording dates)",
+  "signal unit not stated -> n/a",
+  "wavelength conflict to note: the paper states 660/860 nm and the 2021 PLUX biosignalsplux fNIRS datasheet (support.pluxbiosignals.com/wp-content/uploads/2021/10/biosignalsplux-FNIRS-Datasheet.pdf) lists red 660 nm / infrared 860 nm, but the current PLUX product page lists infrared 950 nm and 24-bit, and the figshare description says '24 bits in the case of fNIRS'; the dataset's own paper value (660/860) is used",
+  "description places the sensors 'around F7 and F8' while the columns say AF7/AF8; column labels kept",
+  "events: task timing is in D2_S<k>_PB.txt / PB_description.json (push-button), not mapped; other modalities (EEG, ECG, EDA, RIP, ACC, keyboard/mouse) not converted",
+  "no probe geometry beyond the two site labels"
+ ]
+}

@@ -1,0 +1,13 @@
+{
+  "TaskName": "cognitivefatigue",
+  "SamplingFrequency": 100.0,
+  "NIRSChannelCount": 4,
+  "NIRSSourceOptodeCount": 2,
+  "NIRSDetectorOptodeCount": 2,
+  "RecordingDuration": 4599.22,
+  "RecordingType": "continuous",
+  "Manufacturer": "PLUX Wireless Biosignals",
+  "ManufacturersModelName": "biosignalsplux (wearable 2-channel fNIRS sensor)",
+  "NIRSPlacementScheme": "montage relative to the 10-20 system, with reference to F7, F8, over dorsolateral prefrontal cortex (see README)",
+  "SNIRFContainerNotes": "Optode positions are stored as NaN in the SNIRF probe: the conversion kept only positions stored inside the original recording files, and these carried none (earlier versions of these files held zeros, which are not positions). Positions kept elsewhere in the original release (for example probe or layout files) may still be recovered."
+}

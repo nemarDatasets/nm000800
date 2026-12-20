@@ -1,0 +1,298 @@
+{
+ "id": "figshare_28188143",
+ "n_files": 10,
+ "checked": 10,
+ "files": [
+  {
+   "file": "sub-01/nirs/sub-01_task-cognitivefatigue_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-01_task-cognitivefatigue.\n\nThe search strings were:\n<WORK_DIR>",
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 4,
+   "types": {
+    "fnirs_cw_amplitude": 4
+   },
+   "n_fnirs": 4,
+   "sfreq": 100.00000000000001,
+   "n_times": 441566,
+   "sidecar_sfreq": 100.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.0005510285496711731
+   },
+   "wavelengths": [
+    660.0,
+    860.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-02/nirs/sub-02_task-cognitivefatigue_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-02_task-cognitivefatigue.\n\nThe search strings were:\n<WORK_DIR>",
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 4,
+   "types": {
+    "fnirs_cw_amplitude": 4
+   },
+   "n_fnirs": 4,
+   "sfreq": 100.0,
+   "n_times": 435599,
+   "sidecar_sfreq": 100.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.001292721927165985
+   },
+   "wavelengths": [
+    660.0,
+    860.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-03/nirs/sub-03_task-cognitivefatigue_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-03_task-cognitivefatigue.\n\nThe search strings were:\n<WORK_DIR>",
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 4,
+   "types": {
+    "fnirs_cw_amplitude": 4
+   },
+   "n_fnirs": 4,
+   "sfreq": 100.0,
+   "n_times": 459922,
+   "sidecar_sfreq": 100.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.0006297245621681213
+   },
+   "wavelengths": [
+    660.0,
+    860.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-04/nirs/sub-04_task-cognitivefatigue_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-04_task-cognitivefatigue.\n\nThe search strings were:\n<WORK_DIR>",
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 4,
+   "types": {
+    "fnirs_cw_amplitude": 4
+   },
+   "n_fnirs": 4,
+   "sfreq": 100.0,
+   "n_times": 317289,
+   "sidecar_sfreq": 100.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.0005160480737686156
+   },
+   "wavelengths": [
+    660.0,
+    860.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-05/nirs/sub-05_task-cognitivefatigue_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-05_task-cognitivefatigue.\n\nThe search strings were:\n<WORK_DIR>",
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 4,
+   "types": {
+    "fnirs_cw_amplitude": 4
+   },
+   "n_fnirs": 4,
+   "sfreq": 100.0,
+   "n_times": 369069,
+   "sidecar_sfreq": 100.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.0010164365172386169
+   },
+   "wavelengths": [
+    660.0,
+    860.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-06/nirs/sub-06_task-cognitivefatigue_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-06_task-cognitivefatigue.\n\nThe search strings were:\n<WORK_DIR>",
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 4,
+   "types": {
+    "fnirs_cw_amplitude": 4
+   },
+   "n_fnirs": 4,
+   "sfreq": 100.0,
+   "n_times": 472759,
+   "sidecar_sfreq": 100.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 0.9999166666666667,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.0011978164315223695
+   },
+   "wavelengths": [
+    660.0,
+    860.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-07/nirs/sub-07_task-cognitivefatigue_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-07_task-cognitivefatigue.\n\nThe search strings were:\n<WORK_DIR>",
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 4,
+   "types": {
+    "fnirs_cw_amplitude": 4
+   },
+   "n_fnirs": 4,
+   "sfreq": 100.0,
+   "n_times": 436786,
+   "sidecar_sfreq": 100.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 0.99975,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.001032690703868866
+   },
+   "wavelengths": [
+    660.0,
+    860.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-08/nirs/sub-08_task-cognitivefatigue_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-08_task-cognitivefatigue.\n\nThe search strings were:\n<WORK_DIR>",
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 4,
+   "types": {
+    "fnirs_cw_amplitude": 4
+   },
+   "n_fnirs": 4,
+   "sfreq": 100.0,
+   "n_times": 368559,
+   "sidecar_sfreq": 100.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 0.9999166666666667,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.00048452317714691156
+   },
+   "wavelengths": [
+    660.0,
+    860.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-09/nirs/sub-09_task-cognitivefatigue_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-09_task-cognitivefatigue.\n\nThe search strings were:\n<WORK_DIR>",
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 4,
+   "types": {
+    "fnirs_cw_amplitude": 4
+   },
+   "n_fnirs": 4,
+   "sfreq": 100.00000000000001,
+   "n_times": 425288,
+   "sidecar_sfreq": 100.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 0.999875,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.0011047571897506712
+   },
+   "wavelengths": [
+    660.0,
+    860.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-10/nirs/sub-10_task-cognitivefatigue_nirs.snirf",
+   "warnings": [
+    "Did not find any events.tsv associated with sub-10_task-cognitivefatigue.\n\nThe search strings were:\n<WORK_DIR>",
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk"
+   ],
+   "n_ch": 4,
+   "types": {
+    "fnirs_cw_amplitude": 4
+   },
+   "n_fnirs": 4,
+   "sfreq": 100.0,
+   "n_times": 435227,
+   "sidecar_sfreq": 100.0,
+   "sfreq_match": true,
+   "events_tsv": null,
+   "annotations": 0,
+   "events_match": true,
+   "finite_frac": 0.999625,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.001317402720451355
+   },
+   "wavelengths": [
+    660.0,
+    860.0
+   ],
+   "problems": []
+  }
+ ],
+ "n_bad": 0,
+ "types_total": {
+  "fnirs_cw_amplitude": 40
+ },
+ "sfreqs": [
+  100.0,
+  100.00000000000001
+ ],
+ "annotations_total": 0,
+ "verdict": "LOAD_OK",
+ "seconds": 7.1
+}

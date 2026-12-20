@@ -1,0 +1,99 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "title": "Cognitive Fatigue (Varandas et al., 2025)",
+  "description": "This dataset contains wearable two-channel fNIRS recordings (660/860 nm, 100 Hz) from 10 participants performing tasks designed to induce cognitive fatigue, including an ECG lesson, Corsi block-tapping and concentration tasks. It is a BIDS-NIRS (SNIRF) conversion of the public Cognitive Lab release, which was collected with PLUX biosignalsplux devices. The data support research on cognitive fatigue detection and physiological signal analysis.",
+  "methods_description": "Physiological signals were recorded with two biosignalsplux devices (PLUX Wireless Biosignals, Lisbon) at 100 Hz, 16-bit resolution (24-bit for fNIRS). Two fNIRS sensors placed near AF7/AF8 recorded raw red (660 nm) and infrared (860 nm) light intensity while participants performed fatigue-inducing cognitive tasks. Raw intensities were converted unchanged to SNIRF continuous-wave amplitude channels.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "authors": {
+    "Varandas, Rui": {
+      "orcid": "0000-0002-0237-3412"
+    },
+    "Silveira, Inês": {
+      "orcid": "0000-0003-0675-3444"
+    },
+    "Gamboa, Hugo": {
+      "orcid": "0000-0002-4022-7424"
+    }
+  },
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "cognitive fatigue"
+    },
+    {
+      "term": "wearable sensors"
+    },
+    {
+      "term": "biosignals"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    },
+    {
+      "term": "Mental Fatigue",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D005222"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.6084/m9.figshare.28188143.v3",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1016/j.cmpb.2025.108863",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm000800",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm000800",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.3390/s22114010",
+      "identifier_type": "DOI",
+      "relation_type": "References"
+    }
+  ],
+  "funding_references": [
+    {
+      "funder_name": "Foundation for Science and Technology",
+      "award_number": "PD/BDE/150304/2019"
+    }
+  ],
+  "resource_type_general": "Dataset",
+  "resource_type_specific": "fNIRS Dataset",
+  "modalities": [
+    "nirs"
+  ],
+  "sizes": [
+    "1.73 GB (153 files)"
+  ],
+  "formats": [
+    ".csv",
+    ".html",
+    ".json",
+    ".md",
+    ".py",
+    ".sh",
+    ".snirf",
+    ".tsv",
+    ".txt",
+    ".yml"
+  ],
+  "source_hash": "5a31a9a1495c39b7e2afeeac8362f44eba8868fa5403bfd5be94200765c545ec"
+}

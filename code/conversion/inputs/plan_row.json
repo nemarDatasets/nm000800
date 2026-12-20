@@ -1,0 +1,18 @@
+{
+ "id": "figshare_28188143",
+ "cid": "figshare:28188143",
+ "decision": "convert",
+ "reason": "",
+ "family": "table",
+ "fam_order": "4",
+ "hours": "11.55",
+ "participants": "10",
+ "format": "generic:csv; generic:txt",
+ "device": "unknown",
+ "licence": "CC-BY-4.0",
+ "size_gb": "3.2",
+ "n_files": "142",
+ "bids_compliant": "no",
+ "local_path": "<WORK_DIR>",
+ "title": "Cognitive Fatigue"
+}
