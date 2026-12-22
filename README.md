@@ -27,7 +27,7 @@ Varandas, Rui, Silveira, Inês, Gamboa, Hugo. "Cognitive Fatigue". https://figsh
 ## Licence and ethics status (2026-12-02)
 
 - Licence recorded for this deposit: CC-BY-4.0, matching the open licence stated by the source repository.
-- Ethics approvals recorded in dataset_description.json: "The study was conducted according to the guidelines of the Declaration of Helsinki, and approved by the Ethics Committee of NOVA University of Lisbon (approved on the 7 June 2021)." (Silveira et al., Sensors 2022, doi:10.3390/s22114010, Institutional Review Board Statement; same Cognitive Lab study as doi:10.1016/j.cmpb.2025.108863).
+- Ethics approvals recorded in dataset_description.json: "The study was conducted according to the guidelines of the Declaration of Helsinki, and approved by the Ethics Committee of NOVA University of Lisbon (approved on the 7 June 2021)." (Varandas et al., "Automatic Cognitive Fatigue Detection Using Wearable fNIRS and Machine Learning", Sensors 2022, doi:10.3390/s22114010, Institutional Review Board Statement).
 
 
 ## At a glance
@@ -68,7 +68,7 @@ Varandas, Rui, Silveira, Inês, Gamboa, Hugo. "Cognitive Fatigue". https://figsh
 
 ## Known gaps
 
-- Timestamp column is host Unix epoch time with repeated values; not used as the time vector (time = sample index / 100 Hz) and not converted (it encodes recording dates).
+- Timestamp column is host Unix epoch time with repeated values; not used as the time vector (time = sample index / 100 Hz) and not converted (it encodes recording dates). The original fNIRS text files in sourcedata/ still contain this column.
 - signal unit not stated -> n/a.
 - wavelength conflict to note: the paper states 660/860 nm and the 2021 PLUX biosignalsplux fNIRS datasheet (support.pluxbiosignals.com/wp-content/uploads/2021/10/biosignalsplux-FNIRS-Datasheet.pdf) lists red 660 nm / infrared 860 nm, but the current PLUX product page lists infrared 950 nm and 24-bit, and the figshare description says '24 bits in the case of fNIRS'; the dataset's own paper value (660/860) is used.
 - description places the sensors 'around F7 and F8' while the columns say AF7/AF8; column labels kept.
@@ -93,7 +93,7 @@ Varandas, Rui, Silveira, Inês, Gamboa, Hugo. "Cognitive Fatigue". https://figsh
 - Filled in from the paper (3): Manufacturer = PLUX Wireless Biosignals in *_nirs.json (10 files) (doi:10.3390/s22114010, 3. Materials and Methods > 3.1. Data Acquisition, paragraph 25); ManufacturersModelName = biosignalsplux (wearable 2-channel fNIRS sensor) in *_nirs.json (10 files) (doi:10.3390/s22114010, 3. Materials and Methods > 3.1. Data Acquisition, paragraph 25); NIRSPlacementScheme = montage relative to the 10-20 system, with reference to F7, F8, over dorsolateral prefrontal cortex (see README) in *_nirs.json (10 files) (doi:10.3390/s22114010, 3. Materials and Methods > 3.1. Data Acquisition, paragraph 26; rule: descriptive).
 - Stated by the paper, not in the BIDS metadata of this deposit (documented in MATCH.md, not written into data or participant files) (7): placement.sd_distance_mm (20); placement.regions (dorsolateral prefrontal cortex); participants.age_mean (28.2); participants.age_sd (7.6); participants.age_range (22, 48); participants.age_unit (years); participants.population (adults).
 - Disagrees (0): nothing.
-- Ethics: the verbatim Institutional Review Board Statement from Silveira et al. (doi:10.3390/s22114010) is recorded in dataset_description.json EthicsApprovals.
+- Ethics: the verbatim Institutional Review Board Statement from Varandas et al. (doi:10.3390/s22114010) is recorded in dataset_description.json EthicsApprovals.
 
 ## Known issues
 

@@ -1,4 +1,9 @@
+1.0.22	2026-12-22
+	- README.md attributes the ethics statement to its actual source, Varandas et al., Sensors 2022 (doi:10.3390/s22114010).
+	- README.md and sourcedata/README state that the original fNIRS text files in sourcedata/ contain exact recording timestamps.
+
 1.0.21	2026-12-20
+	- Removed internal strings from code/.
 
 1.0.20	2026-12-20
 	- Reconciled the README directory layout with the 10 subjects, 10 one-run SNIRF recordings, 4 channels per recording, 100 Hz sampling rate, 135 sourcedata files, and included LICENSE.
