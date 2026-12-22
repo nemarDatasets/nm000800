@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Cognitive Fatigue (Varandas et al., 2025)",
-  "description": "This dataset contains wearable functional near-infrared spectroscopy (fNIRS) recordings from 10 participants performing tasks designed to induce cognitive fatigue, including an ECG lesson, Corsi block-tapping and concentration tasks. Signals were acquired with a two-channel PLUX biosignalsplux fNIRS sensor (660/860 nm, 100 Hz) placed near the AF7/AF8 sites. It is a BIDS-NIRS (SNIRF) conversion of the public Cognitive Lab release, totalling about 11.6 hours of raw CW amplitude data.",
-  "methods_description": "Physiological signals were recorded with biosignalsplux devices (PLUX Wireless Biosignals, Lisbon) at 100 Hz sampling frequency. fNIRS provided raw red (660 nm) and infrared (860 nm) light intensity from two sensors (AF7, AF8). Participants performed cognitively demanding tasks to induce fatigue. Source tables were converted to SNIRF 1.1 without filtering or resampling.",
+  "description": "This dataset provides wearable fNIRS recordings from 10 participants performing tasks designed to induce cognitive fatigue, including an ECG lesson, Corsi block-tapping and concentration tasks. Signals were acquired with two PLUX biosignalsplux fNIRS sensors (red and infrared light intensity, 100 Hz) and converted to BIDS-NIRS in SNIRF format as continuous-wave amplitude channels. It supports research on cognitive fatigue detection and cognitive process investigation using wearable biosignals.",
+  "methods_description": "Physiological signals were recorded with two biosignalsplux devices (PLUX Wireless Biosignals, Lisbon) at 100 Hz, with 16-bit resolution (24-bit for fNIRS). Two-channel fNIRS sensors measured red (660 nm) and infrared (860 nm) light intensity near AF7/AF8. Participants performed tasks inducing cognitive fatigue. Raw signal tables were converted unchanged to SNIRF 1.1.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -31,14 +31,12 @@
       "term": "biosignals"
     },
     {
+      "term": "SNIRF"
+    },
+    {
       "term": "Spectroscopy, Near-Infrared",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
-    },
-    {
-      "term": "Mental Fatigue",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D005222"
     }
   ],
   "related_identifiers": [
@@ -94,5 +92,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "83fb5afb825c853701bb045f6202bf4fe9233035bb4c0ea85703acdf5605b733"
+  "source_hash": "026f89c97b8808f325680d9fca163ab9ed9801fd6b3c23cc8303656eca3fd6d9"
 }
