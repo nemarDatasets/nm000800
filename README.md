@@ -1,6 +1,6 @@
 # Cognitive Fatigue (Varandas et al., 2025)
 
-The original source files (sourcedata/) are not part of this NEMAR copy: they were removed on 2026-12-25. Statements below about sourcedata/ describe earlier versions.
+The original source files are not part of this copy: `sourcedata/` was removed on 2026-12-25. They remain available from the figshare record (see Source).
 
 [![Paper DOI](https://img.shields.io/badge/Paper%20DOI-10.1016%2Fj.cmpb.2025.108863-blue)](https://doi.org/10.1016/j.cmpb.2025.108863)
 
@@ -13,7 +13,7 @@ BIDS-NIRS conversion of a public fNIRS data release (BIDS 1.10, SNIRF). Please c
 
 ## Citation and contact
 
-Varandas, Rui, Silveira, Inês, Gamboa, Hugo. "Cognitive Fatigue". https://figshare.com/articles/dataset/Cognitive_Fatigue/28188143. This deposit is a converted from upstream recordings BIDS conversion of that release.
+Varandas, Rui, Silveira, Inês, Gamboa, Hugo. "Cognitive Fatigue". https://figshare.com/articles/dataset/Cognitive_Fatigue/28188143. This deposit is a BIDS-NIRS conversion of the fNIRS recordings of that release.
 
 ## Source
 
@@ -26,7 +26,7 @@ Varandas, Rui, Silveira, Inês, Gamboa, Hugo. "Cognitive Fatigue". https://figsh
 - Associated paper: doi:10.1016/j.cmpb.2025.108863 (Cognitive Lab: A dataset of biosignals and HCI features for cognitive process investigation) [paper link (confirmed, repo;title)]
 
 
-## Licence and ethics status (2026-12-02)
+## Ethics and licence
 
 - Licence recorded for this deposit: CC-BY-4.0, matching the open licence stated by the source repository.
 - Ethics approvals recorded in dataset_description.json: "The study was conducted according to the guidelines of the Declaration of Helsinki, and approved by the Ethics Committee of NOVA University of Lisbon (approved on the 7 June 2021)." (Varandas et al., "Automatic Cognitive Fatigue Detection Using Wearable fNIRS and Machine Learning", Sensors 2022, doi:10.3390/s22114010, Institutional Review Board Statement).
@@ -34,13 +34,13 @@ Varandas, Rui, Silveira, Inês, Gamboa, Hugo. "Cognitive Fatigue". https://figsh
 
 ## At a glance
 
-- 10 participant(s); 10 SNIRF recording(s); task(s): cognitivefatigue; device (sidecar): PLUX Wireless Biosignals biosignalsplux (wearable 2-channel fNIRS sensor); sampling 100.0 Hz (conversion is converted from upstream recordings; details in Conversion below).
+- 10 participant(s); 10 SNIRF recording(s); task(s): cognitivefatigue; device (sidecar): PLUX Wireless Biosignals biosignalsplux (wearable 2-channel fNIRS sensor); sampling 100.0 Hz (details in Conversion below).
 
 ## Contents of this copy
 
 - Recordings converted: 10 of 10 selected (table files in the release); subjects: 10; total duration: 11.561 h.
 - fNIRS recording files found by the census, by format: {'table': 10}. Only the table files were converted.
-- Other files in the release were not converted and remain documented in the source inventory.
+- Not converted and not included: the EEG, ECG, EDA, RIP, ACC, push-button, keyboard, mouse, screenshot and task-result files of the release. They remain available from the figshare record.
 - Tasks (BIDS task labels): cognitivefatigue.
 - BIDS channel types in the converted files (channel count over all runs): {'NIRSCWAMPLITUDE': 40}. channels.tsv units are n/a unless the SNIRF file states a dataUnit.
 
@@ -70,17 +70,16 @@ Varandas, Rui, Silveira, Inês, Gamboa, Hugo. "Cognitive Fatigue". https://figsh
 
 ## Known gaps
 
-- Timestamp column is host Unix epoch time with repeated values; not used as the time vector (time = sample index / 100 Hz) and not converted (it encodes recording dates). The original fNIRS text files in sourcedata/ still contain this column.
+- Timestamp column is host Unix epoch time with repeated values; not used as the time vector (time = sample index / 100 Hz) and not converted (it encodes recording dates). The source text files that hold this column are not part of this copy.
 - signal unit not stated -> n/a.
 - wavelength conflict to note: the paper states 660/860 nm and the 2021 PLUX biosignalsplux fNIRS datasheet (support.pluxbiosignals.com/wp-content/uploads/2021/10/biosignalsplux-FNIRS-Datasheet.pdf) lists red 660 nm / infrared 860 nm, but the current PLUX product page lists infrared 950 nm and 24-bit, and the figshare description says '24 bits in the case of fNIRS'; the dataset's own paper value (660/860) is used.
 - description places the sensors 'around F7 and F8' while the columns say AF7/AF8; column labels kept.
 - events: task timing is in D2_S<k>_PB.txt / PB_description.json (push-button), not mapped; other modalities (EEG, ECG, EDA, RIP, ACC, keyboard/mouse) not converted.
 - no probe geometry beyond the two site labels.
 
-## Source data, code and quality checks (version 1.0.1)
+## Code and quality checks
 
-- sourcedata/figshare_28188143/: the original release files exactly as downloaded (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
-- code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
+- code/: the conversion code and inputs used for this copy, run.sh to repeat it after downloading the release from figshare, review and gate reports.
 - code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
 - code/qc/: unit check OK; channel layout CONSISTENT, 2 outlier recordings.
 - Paper (not included as PDF: licence/availability): https://doi.org/10.1016/j.cmpb.2025.108863
@@ -89,7 +88,7 @@ Varandas, Rui, Silveira, Inês, Gamboa, Hugo. "Cognitive Fatigue". https://figsh
 
 - Paper: Inês Silveira (first author) (2025). Cognitive Lab: A dataset of biosignals and HCI features for cognitive process investigation. Computer Methods and Programs in Biomedicine. https://doi.org/10.1016/j.cmpb.2025.108863
 - Association with this dataset: confirmed (data statement: data descriptor of the Cognitive Lab datasets; deposit cites its DOI; the figshare record repeats its D2 text / deposit ReferencesAndLinks doi:1 [...]; N: 10 participants (D2) / deposit 10 sub-* folders; task: ECG lesson, Corsi block-tapping and concentration tasks inducing cognitive fatigue / deposit TaskName cognitivefatigue; device: biosignalsplux (PLUX) 2-channel fNIRS, 660/860 nm, 100 Hz, 2 cm / deposit 100 Hz, 660/860 nominal, 2 src, 2 det, 2 pairs; authors: Silveira I., Varandas R., Gamboa H. et al. (CMPB 2025); Varandas R. et al. (Sensors 2022) / deposit Authors: Varandas, Rui; Silveira, Ines; Gamboa, Hug [...]).
-- Checked against this deposit at commit 2973f2b081fc (match in code/paper_match/match.json; every fact with deposit value, paper value, verdict, quote and source/page in code/paper_match/MATCH.md).
+- Checked against an earlier version of this deposit (match in code/paper_match/match.json; every fact with deposit value, paper value, verdict, quote and source/page in code/paper_match/MATCH.md).
 - No copy of the paper in this deposit: the licence of the available copy (tdm-only) does not allow redistribution; citation and short quotes only.
 - Agrees (4): device.sampling_rate_hz (100); device.wavelengths_nm (660, 860); placement.n_channels (2); participants.n (10).
 - Filled in from the paper (3): Manufacturer = PLUX Wireless Biosignals in *_nirs.json (10 files) (doi:10.3390/s22114010, 3. Materials and Methods > 3.1. Data Acquisition, paragraph 25); ManufacturersModelName = biosignalsplux (wearable 2-channel fNIRS sensor) in *_nirs.json (10 files) (doi:10.3390/s22114010, 3. Materials and Methods > 3.1. Data Acquisition, paragraph 25); NIRSPlacementScheme = montage relative to the 10-20 system, with reference to F7, F8, over dorsolateral prefrontal cortex (see README) in *_nirs.json (10 files) (doi:10.3390/s22114010, 3. Materials and Methods > 3.1. Data Acquisition, paragraph 26; rule: descriptive).
@@ -107,15 +106,9 @@ Varandas, Rui, Silveira, Inês, Gamboa, Hugo. "Cognitive Fatigue". https://figsh
 
 ## Directory layout
 
-- `sub-01/` .. `sub-10/` (`10` subjects): Each subject directory contains `nirs/` with `1` run (`10` SNIRF recordings total), `4` channels per recording (`4` channels per run; `40` channels across all runs), sampled at `100 Hz`, plus `*_nirs.json`, `*_channels.tsv`, `*_events.tsv`, `*_optodes.tsv`, and `*_coordsystem.json`.
+- `sub-01/` .. `sub-10/` (`10` subjects): Each subject directory contains `nirs/` with `1` run (`10` SNIRF recordings total), `4` channels per recording (`4` channels per run; `40` channels across all runs), sampled at `100 Hz`, plus `*_nirs.json`, `*_channels.tsv`, `*_optodes.tsv`, and `*_coordsystem.json`.
 - `participants.tsv`, `participants.json`: Participant demographics (`participant_id`, `age`, `sex`) for all `10` subjects.
 - `derivatives/neuralreport/`: 4-file NeuralReport QC summary.
-- `sourcedata/`: Source release files, manifest, and licence notes.
 - `code/`: Conversion scripts and QC outputs.
 - `LICENSE`: Official CC-BY-4.0 licence text.
 - `dataset_description.json`, `CHANGES`, `README.md`: Root BIDS metadata.
-
-
-## Sourcedata contents
-
-- `sourcedata/` contains 135 files (`sourcedata/figshare_28188143/` raw multimodal text/CSV/JSON files for all 10 participants, plus `sourcedata/README` and `sourcedata/LICENCE-source.txt`) preserved alongside the BIDS-NIRS recordings.

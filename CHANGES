@@ -1,3 +1,10 @@
+1.0.23	2026-12-25
+	- README.md, participants.json, code/README and code/conversion/run.sh no longer describe sourcedata/ as included; they point to figshare 28188143 version 3.
+	- README.md no longer lists events.tsv files, because this dataset has none, and names the source files that were not converted.
+	- Removed references to unrelated repositories from comments in code/pipeline/.
+	- Added the DOI of the paper that carries the ethics statement (10.3390/s22114010) to ReferencesAndLinks.
+	- No recording or channel file changed.
+
 1.0.22	2026-12-22
   - 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.
 	- README.md attributes the ethics statement to its actual source, Varandas et al., Sensors 2022 (doi:10.3390/s22114010).
