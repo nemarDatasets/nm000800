@@ -99,6 +99,8 @@ Varandas, Rui, Silveira, Inês, Gamboa, Hugo. "Cognitive Fatigue". https://figsh
 ## Known issues
 
 - Raw light intensity as released contains zero or negative samples in 3 of 10 runs (11 of 40 channel recordings; 0.11% of all samples; OmniNIRS deposit check, 2026-11-12). Light intensity is positive, so these are dark or disconnected channels, or values from which the device or export subtracted an offset; the release does not say which. The values are kept as released, so a logarithmic optical-density conversion is undefined for these samples.
+- All 10 recordings contain missing samples, stored as NaN: 276 of the 4,162,064 source rows end early and lack one or more of the four intensity values (10 to 69 rows per recording; 705 of 16,648,256 channel values). The values that are present are kept as released, and no sample was interpolated or dropped. Handle NaN before filtering.
+
 ## SNIRF container notes
 - Optode positions are stored as NaN in the SNIRF probe: the conversion kept only positions stored inside the original recording files, and these carried none (earlier versions of these files held zeros, which are not positions). Positions kept elsewhere in the original release (for example probe or layout files) may still be recovered.
 - All 10 files open with `mne.io.read_raw_snirf` (MNE-Python 1.13.2) and pass the pysnirf2 validator; the data arrays are identical to the previous version.

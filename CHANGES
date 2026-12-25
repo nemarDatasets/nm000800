@@ -1,3 +1,7 @@
+1.0.24	2026-12-25
+	- README.md states that all 10 recordings contain missing samples (NaN) where rows of the source text files are incomplete, with counts.
+	- No recording or channel file changed.
+
 1.0.23	2026-12-25
 	- README.md, participants.json, code/README and code/conversion/run.sh no longer describe sourcedata/ as included; they point to figshare 28188143 version 3.
 	- README.md no longer lists events.tsv files, because this dataset has none, and names the source files that were not converted.
