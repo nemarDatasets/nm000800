@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Cognitive Fatigue (Varandas et al., 2025)",
-  "description": "A BIDS-NIRS conversion of the fNIRS recordings from the Cognitive Fatigue release of the Cognitive Lab datasets. Ten participants were recorded with a wearable two-channel PLUX biosignalsplux fNIRS sensor (red 660 nm and infrared 860 nm, 100 Hz) over frontal sites (AF7/AF8) while performing tasks designed to induce cognitive fatigue. Raw light-intensity signals are provided as continuous-wave amplitude channels in SNIRF format, totalling about 11.6 hours of recording.",
-  "methods_description": "Participants' physiological signals were recorded with biosignalsplux devices (PLUX Wireless Biosignals, Lisbon) at 100 Hz. The fNIRS sensor yields raw red and infrared light intensity from two frontal sites. The tasks included an ECG lesson, Corsi block-tapping and concentration tasks that induce cognitive fatigue. Text-table exports were converted to SNIRF 1.1 without filtering, resampling or rescaling.",
+  "description": "BIDS-NIRS conversion of the fNIRS recordings from the public Cognitive Fatigue release. Ten participants wore a wearable two-channel PLUX biosignalsplux fNIRS sensor (red and infrared light, 100 Hz) over frontal sites (AF7/AF8) while performing tasks designed to induce cognitive fatigue, including an ECG lesson, Corsi block-tapping and concentration tasks. The data are stored as continuous-wave amplitude SNIRF files, totaling about 11.6 hours.",
+  "methods_description": "Physiological signals were recorded with biosignalsplux devices (PLUX Wireless Biosignals, Lisbon) at 100 Hz. The fNIRS sensor measured raw red (660 nm) and infrared (860 nm) light intensity at two sites. Source text tables were converted to SNIRF 1.1 without filtering, resampling or rescaling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -34,9 +34,7 @@
       "term": "prefrontal cortex"
     },
     {
-      "term": "Mental Fatigue",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D005222"
+      "term": "biosignals"
     }
   ],
   "related_identifiers": [
@@ -91,5 +89,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "eaaff08f44d7d43567de5395304fe93058527450468c42e15f128b6754d3b12b"
+  "source_hash": "f2a0b7604e0cc8e8b26629cee214122d17c6d16195ce70d99529957e5b08bc07"
 }
