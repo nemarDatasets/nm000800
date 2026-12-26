@@ -18,15 +18,15 @@ Of the 171 files listed for version 3, all 10 fNIRS signal tables were converted
 
 ## Timing and file history
 
-The current tree has 145 tracked files, including ten SNIRF recordings and no source tables. An earlier revision included 131 annex pointers under `sourcedata/`, including ten for the original fNIRS tables. Those tables contain absolute Unix timestamps wherever the Timestamp field is populated. Removing the directory from the current tree left the earlier pointers in Git history. The SNIRF files store elapsed seconds and use `unknown` for MeasurementDate and MeasurementTime.
+The current tree has 145 tracked files, including ten SNIRF recordings and no source tables. An earlier revision included 131 annex pointers under `sourcedata/`, including ten for the original fNIRS tables. The SHA-256 checksums in those ten pointers match the Figshare version 3 tables. Of their 4,162,064 rows, 4,161,911 contain absolute Unix timestamps and 153 have an empty timestamp field. Removing the directory from the current tree left the earlier pointers in Git history. The SNIRF files store elapsed seconds and use `unknown` for MeasurementDate and MeasurementTime.
 
 The label `task-cognitivefatigue` covers the full protocol, including a digital lesson, three repetitions of the Corsi block task, two repetitions of a concentration test and baseline periods. Figshare notes that the initial baseline is not explicitly present in the dataset. The fNIRS tables have no event markers. Timing information from separate push-button files was not mapped to BIDS events, so the runs have no event tables.
 
 ## Acquisition and conversion
 
-PLUX Wireless Biosignals biosignalsplux devices recorded two frontal sites. Figshare describes placement around F7 and F8 in the 10–20 system. The source columns use AF7 and AF8, represented here by S1–D1 and S2–D2 respectively. Each pair has red (660 nm) and infrared (860 nm) measurements, using the wavelengths reported in the fNIRS study. The source gives no numerical optode coordinates. Positions are NaN in SNIRF and `n/a` in the optode tables.
+PLUX Wireless Biosignals biosignalsplux devices recorded two frontal sites. Figshare describes placement around F7 and F8 in the 10–20 system. The source columns use AF7 and AF8, represented here by S1–D1 and S2–D2 respectively. Each pair has red (660 nm) and infrared (860 nm) measurements, using the wavelengths reported in the fNIRS study. The fNIRS study reports a 2 cm emitter-to-detector distance. The source gives no numerical optode coordinates. Positions are NaN in SNIRF and `n/a` in the optode tables.
 
-The converter stored the four intensity columns as continuous-wave amplitude channels without filtering, resampling, scaling or conversion to haemoglobin concentrations. The source does not specify a unit for these values, so the channel tables use `n/a`. The time axis starts at zero and advances by 0.01 seconds per row at the acquisition rate of 100 Hz. This avoids copying the repeated host timestamps and does not preserve any irregular timing between rows.
+Figshare reports that the signals were already converted to physical units. The converter stored the four intensity columns as continuous-wave amplitude channels without filtering, resampling, scaling or conversion to haemoglobin concentrations. The source does not specify a unit for these values, so the channel tables use `n/a`. The time axis starts at zero and advances by 0.01 seconds per row at the acquisition rate of 100 Hz. This avoids copying the repeated host timestamps and does not preserve any irregular timing between rows.
 
 ## Signal limitations
 
@@ -47,6 +47,10 @@ The Institutional Review Board Statement in [Varandas et al. (2022)](https://doi
 
 > The study was conducted according to the guidelines of the Declaration of Helsinki, and approved by the Ethics Committee of NOVA University of Lisbon (approved on the 7 June 2021).
 
-The same article reports
+Section 2.2 of the Figshare release states
+
+> Written informed consent was obtained before participating and all Ethical Procedures approved by the Ethics Committee of NOVA University of Lisbon were thoroughly followed.
+
+The 2022 article also reports
 
 > Informed consent was obtained from all subjects involved in the study.

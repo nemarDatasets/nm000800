@@ -1,3 +1,6 @@
+1.0.29	2026-12-26
+  - Document the timestamp count in the original Figshare tables, the study’s optode spacing and the consent statement in the release. Refresh NeuralReport for the ten recordings.
+
 1.0.28	2026-12-26
   - Preserve empty fields in the Figshare v3 parser. Correct the channel assignments on 153 rows across ten runs, update missing-value counts and regenerate NeuralReport. Document the historical source pointers and the difference between the study description and released files.
 

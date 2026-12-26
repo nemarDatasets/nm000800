@@ -1,7 +1,6 @@
 {
   "qc_passed": true,
   "generated_at": "2026-12-26T15:50:04+00:00",
-  "dataset_id": "nm000800",
   "dataset_title": "Cognitive Fatigue (Varandas et al., 2025)",
   "modality": "fnirs",
   "wrapper_class": "BidsFnirs",
