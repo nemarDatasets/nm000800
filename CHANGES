@@ -1,118 +1,80 @@
+1.0.26	2026-12-26
+	- Select the ten fNIRS tables from the downloaded release at conversion time. Organize study evidence under code/references and condense the release history.
+
 1.0.25	2026-12-26
-	- Pinned the Figshare URL to release 3 and clarified the registry title, fNIRS subset, timing and signal limitations in README.md.
-	- Removed unrelated repository examples and local references from the code snapshot and report text.
+	- Pin the Figshare URL to release 3 (10.6084/m9.figshare.28188143.v3). Clarify the title, fNIRS subset, timing and signal limitations. Remove unrelated repository examples and local report references.
 
 1.0.24	2026-12-25
-	- README.md states that all 10 recordings contain missing samples (NaN) where rows of the source text files are incomplete, with counts.
-	- No recording or channel file changed.
+	- Document missing intensity values in all ten runs.
 
 1.0.23	2026-12-25
-	- README.md, participants.json, code/README and code/conversion/run.sh no longer describe sourcedata/ as included; they point to figshare 28188143 version 3.
-	- README.md no longer lists events.tsv files, because this dataset has none, and names the source files that were not converted.
-	- Removed references to unrelated repositories from comments in code/pipeline/.
-	- Added the DOI of the paper that carries the ethics statement (10.3390/s22114010) to ReferencesAndLinks.
-	- No recording or channel file changed.
+	- Update the conversion instructions, scope and participant metadata after source removal. Cite the Sensors ethics statement.
 
 1.0.22	2026-12-22
-	- 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.
-	- README.md attributes the ethics statement to its actual source, Varandas et al., Sensors 2022 (doi:10.3390/s22114010).
-	- README.md and sourcedata/README state that the original fNIRS text files in sourcedata/ contain exact recording timestamps.
+	- Clarify the ethics citation and timestamp handling. On 2026-12-25 the administrator removed the original source files without changing recordings.
 
 1.0.21	2026-12-20
-	- Removed internal strings from code/.
+	- Clean internal wording in code.
 
 1.0.20	2026-12-20
-	- Reconciled the README directory layout with the 10 subjects, 10 one-run SNIRF recordings, 4 channels per recording, 100 Hz sampling rate, 135 sourcedata files, and included LICENSE.
-	- Scrubbed internal workstation paths, personal contact details, worker tags, and obsolete process wording from code, review notes, and change history; retained the paper-match record without a paper copy.
-	- Confirmed the dataset Name remains "Cognitive Fatigue (Varandas et al., 2025)" and synchronized dataset_description.json to Version 1.0.20.
+	- Reconcile the file inventory and clean workstation references.
 
 1.0.19	2026-12-20
-	- Replaced remaining hardcoded workstation paths in code with generic placeholders, reconciled per-recording metadata and sourcedata inventory, and ensured official NEMAR LICENSE.
+	- Correct recording metadata and remove local paths.
 
 1.0.18	2026-12-20
-	- Root LICENSE contains the official CC-BY-4.0 text; aligned SourceDatasets[0].Version to "3" and bumped Version to 1.0.18.
-	- Renamed README to README.md, added Directory layout section, and replaced hardcoded local paths in code/ with generic placeholders.
-	- Republished main from a clean single-commit history so removed historical documentation and tooling debris no longer remain in reachable git history.
+	- Pin the source version, standardize the licence and update README.md. The repository was republished with a new history at this release.
 
 1.0.17	2026-12-15
-	  - Remediation for the name review: Name set to 'Cognitive Fatigue (Varandas et al., 2025)' (upstream Figshare title 'Cognitive Fatigue', 10.6084/m9.figshare.28188143.v3); README H1 and .nemar/metadata.json title synchronized to the same string.
-  - EthicsApprovals replaced with the verbatim Institutional Review Board Statement from the dataset's own paper (Silveira et al., Sensors 2022, doi:10.3390/s22114010, PMC9183003): the study was approved by the Ethics Committee of NOVA University of Lisbon (approved on the 7 June 2021).
-	  - Removed an obsolete source-code crosswalk note and corrected the README sentence that referenced it; no recording data changed.
-  - Added the 4-file derivatives/neuralreport/ QC derivative (README.md, dataset_description.json, report.html, summary.json).
-  - Version in dataset_description.json set to 1.0.17 (was 1.0.16).
+	- Align the short registry title and author-year citation across metadata. Update ethics and add NeuralReport.
 
 1.0.16	2026-12-02
-  - Verified dataset Name matches exact upstream Figshare title 'Cognitive Fatigue' and README H1.
-  - Corrected README Participants section to accurately document participants.tsv columns (participant_id, age, sex), updated CC-BY-4.0 licence wording, and reconciled sourcedata/README wording regarding omitted files. No signal data changed.
-  - Version in dataset_description.json set to 1.0.16 (was 1.0.15).
+	- Correct the participant and licence descriptions.
 
 1.0.15	2026-12-02
-  - Enrichment: Name 'Cognitive Fatigue (fNIRS)' -> author title.
-  - Enrichment: SourceDatasets DOI bare.
-  - Enrichment: README citation section.
-  - Enrichment: README licence/ethics status.
-  - Enrichment: README at-a-glance.
-  - Enrichment: removed 3 doc/image files.
-  - Version in dataset_description.json set to 1.0.15 (was 1.0.14).
+	- Update the title, citation and DOI format. Exclude three documents or images.
 
 1.0.14	2026-11-30
-	  - README: clarified that the mapping from source codes to BIDS labels is not included.
-  - sourcedata/README: heading no longer calls this copy private.
-  - No data file changed.
-  - Version in dataset_description.json set to 1.0.14 (was 1.0.13).
+	- Clarify the subject label documentation.
 
 1.0.13	2026-11-28
-  - SNIRF files: unknown optode positions stored as NaN instead of placeholder numbers.
-  - No data value was changed; README and *_nirs.json sidecars document the above.
+	- Store unknown optode positions as NaN.
+
 1.0.12	2026-11-26
-	  - Privacy hygiene: removed the macOS Finder metadata file (source-release tooling debris; no data).
-	  - Privacy hygiene: replaced a personal workstation path in the PATH line of `code/pipeline/fnirs_deposit.sh`. No data changed.
+	- Remove desktop metadata and a workstation path.
 
 1.0.11
-  - sourcedata/LICENCE-source.txt: removed the note that this copy is private and not a redistribution; the licence of the source permits redistribution
+	- Correct the source licence notice.
 
 1.0.10
-  - Version 1.0.10 recorded in dataset_description.json; root LICENSE added (official CC-BY-4.0 text).
+	- Add the full CC BY 4.0 licence.
 
 1.0.9
-	  - README: source-copy wording replaced; the licence of the source permits redistribution.
-	  - dataset_description.json: GeneratedBy no longer describes the conversion as made for a restricted copy.
+	- Clarify the conversion description and source rights.
 
 1.0.8
-  - Removed the outdated README note saying that original files are not included under sourcedata/; signal data were not changed
+	- Update the source inventory.
 
 1.0.7
-  - EthicsApprovals added: approving committee and approval number as printed in the associated paper (doi:10.1016/j.cmpb.2025.108863)
+	- Add ethics metadata.
 
 1.0.6
-  - Name changed to "Wearable fNIRS, EEG, ECG, EDA, respiration and motion during cognitive fatigue tasks in adults (Silveira et al. 2025)" (was "fNIRS, EEG and biosignals during cognitive fatigue tasks (Silveira et al. 2025)"); README title updated to match
-	  - The participant-code mapping note was moved to the source-data documentation.
-  - GeneratedBy CodeURL now points to the conversion code kept in this deposit (code/); the previous URL did not resolve
-  - Paper DOI badge added to README (for the EEGDash 'Read paper' link)
-  - participants.tsv: age column added from the release participant file (years, as stated in the associated paper)
-  - participants.tsv: sex column added from the release participant file (F/M as defined by the file's footnote)
+	- Update the title, code link and paper citation. Add age and sex.
 
 1.0.5
-  - Paper-match notes: internal tool names removed; no fact, value or verdict changed.
+	- Edit paper comparison notes.
 
 1.0.4
-  - README Known issues: zero or negative samples in the raw light intensity, counted over all runs (values unchanged).
+	- Describe nonpositive intensities.
 
 1.0.3
-	  - Enrichment pass, missing values only: nothing already in the deposit was changed.
-  - dataset_description.json: Funding added (1 entry), copied verbatim (funder and award) from the Crossref record of the dataset paper (doi:10.1016/j.cmpb.2025.108863).
+	- Add funding information.
 
 1.0.2
-	  - Paper/report match: code/paper_match/ records fact-by-fact deposit values, paper values, verdicts, short quotes, and sources; README includes the "Paper and verification" section.
-  - No copy of the paper added: the licence of the available copy (tdm-only) does not allow redistribution; citation and short quotes only.
-  - *_nirs.json: Manufacturer, ManufacturersModelName, NIRSPlacementScheme added to 10 sidecar files (descriptive fields stated by the paper); no value from the data changed.
+	- Document study evidence and add device and placement metadata.
 
 1.0.1
-  - sourcedata/ added: the original release files exactly as downloaded (132 files, 1,522,231,060 bytes; 10 left out by the privacy screen), with sha256/md5 manifest, repository checksum checks, licence and retrieval notes (sourcedata/README).
-  - code/ added: converter snapshot c23d9f42a1, dataset config, census inputs, run.sh, gate/QC scripts, review and gate reports.
-  - code/qc/ added: unit check OK; channel layout CONSISTENT, 2 outlier recordings.
-  - code/processing/ added: config.py (MNE-BIDS-Pipeline-style settings for this dataset) and fnirs_pipeline.py: one command (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`) runs optical density, scalp-coupling index, TDDR, Beer-Lambert law, band-pass, epochs and evoked responses into derivatives/.
-  - Name changed to "fNIRS, EEG and biosignals during cognitive fatigue tasks (Silveira et al. 2025)" (was "Cognitive Fatigue (fNIRS)").
+	- Add original files, conversion scripts, checks and optional processing code. Expand the title.
 
 1.0.0
-  - Initial NEMAR deposit.
+	- Initial NEMAR deposit.

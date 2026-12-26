@@ -1,11 +1,11 @@
-# Paper/report match of this deposit
+# Acquisition details and participant evidence
 
 - Paper: Inês Silveira (first author) (2025). Cognitive Lab: A dataset of biosignals and HCI features for cognitive process investigation. Computer Methods and Programs in Biomedicine. https://doi.org/10.1016/j.cmpb.2025.108863
-- Association: confirmed (data statement: data descriptor of the Cognitive Lab datasets; deposit cites its DOI; the figshare record repeats its D2 text / deposit ReferencesAndLinks doi:1 [...]; N: 10 participants (D2) / deposit 10 sub-* folders; task: ECG lesson, Corsi block-tapping and concentration tasks inducing cognitive fatigue / deposit TaskName cognitivefatigue; device: biosignalsplux (PLUX) 2-channel fNIRS, 660/860 nm, 100 Hz, 2 cm / deposit 100 Hz, 660/860 nominal, 2 src, 2 det, 2 pairs; authors: Silveira I., Varandas R., Gamboa H. et al. (CMPB 2025); Varandas R. et al. (Sensors 2022) / deposit Authors: Varandas, Rui; Silveira, Ines; Gamboa, Hug [...]).
+- Figshare version 3 links both papers through DataCite. The 2022 Sensors study (https://doi.org/10.3390/s22114010) supplies the ethics statement and sensor wavelengths.
 - Checked against commit 2973f2b081fc of this dataset.
 - Licence of the copy used: tdm-only (no redistribution: quotes cut to 200 characters).
 - Quotes are verbatim from the paper/report; quotes that the privacy screen flags are withheld (source/page kept).
-- Verdicts: agree = same value; fill = stated by the paper/report, missing in the deposit; disagree = different value (the data are kept; see README Known issues).
+- Verdicts: agree = same value; fill = stated by the paper/report, missing in the deposit; disagree = different value (the data are kept; see README Signal limitations).
 
 | fact | deposit value | paper value | verdict | quote | source/page |
 | --- | --- | --- | --- | --- | --- |

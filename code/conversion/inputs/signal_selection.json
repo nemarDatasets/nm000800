@@ -1,0 +1,6 @@
+{
+  "pattern": "D2_S*_fNIRS.txt",
+  "expected_tables": 10,
+  "format": "generic:txt",
+  "release": "10.6084/m9.figshare.28188143.v3"
+}

@@ -19,7 +19,21 @@ def reroot(x):
         return {k: reroot(v) for k, v in x.items()}
     return x
 plan = reroot(plan); row = reroot(row)
-meas = reroot(json.load(open(os.path.join(a.inputs, 'census_measure.json'))))
+from pathlib import Path
+from collections import Counter
+
+def signal_inventory(root, selection):
+    tables = sorted(root.glob(selection["pattern"]))
+    if len(tables) != selection["expected_tables"] or not all(p.is_file() for p in tables):
+        raise ValueError(f"Expected {selection['expected_tables']} fNIRS tables in {root}")
+    return {
+        "recordings": [{"format": selection["format"], "path": p.name, "size": p.stat().st_size}
+                       for p in tables],
+        "exts": dict(Counter(p.suffix.lstrip(".").lower() for p in root.iterdir() if p.is_file())),
+    }
+
+selection = json.loads((Path(a.inputs) / "signal_selection.json").read_text())
+meas = signal_inventory(Path(src), selection)
 C.load_plan = lambda pid: plan
 C.load_row = lambda cid: row
 C.load_measure = lambda cid: meas
