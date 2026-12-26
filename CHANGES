@@ -1,5 +1,5 @@
 1.0.28	2026-12-26
-	- Preserve empty fields in the Figshare v3 parser. Correct the channel assignments on 153 rows across ten runs, update missing-value counts and regenerate NeuralReport. Document the historical source pointers and the difference between the study description and released files.
+  - Preserve empty fields in the Figshare v3 parser. Correct the channel assignments on 153 rows across ten runs, update missing-value counts and regenerate NeuralReport. Document the historical source pointers and the difference between the study description and released files.
 
 1.0.27	2026-12-26
 	- Regenerate NeuralReport from all ten SNIRF recordings. The recordings are unchanged.
