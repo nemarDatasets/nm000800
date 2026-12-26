@@ -1,6 +1,7 @@
 {
   "qc_passed": true,
-  "generated_at": "2026-12-26T14:36:42+00:00",
+  "generated_at": "2026-12-26T15:50:04+00:00",
+  "dataset_id": "nm000800",
   "dataset_title": "Cognitive Fatigue (Varandas et al., 2025)",
   "modality": "fnirs",
   "wrapper_class": "BidsFnirs",
@@ -204,7 +205,7 @@
       "study": "BidsFnirs",
       "task": "Other",
       "device": "fNIRS",
-      "report": "bidsfnirs/bidsfnirs_light_20261226T143627Z_validation.html",
+      "report": "bidsfnirs/bidsfnirs_light_20261226T154957Z_validation.html",
       "snapshot_key": "bidsfnirs_light",
       "figures": {},
       "primary": null,
@@ -222,36 +223,36 @@
       ],
       "branches": [],
       "owned": {},
-      "cache_root": "540edb06a76b0ff7",
+      "cache_root": "4ae5a3229b443896",
       "complete": true
     },
-    "generated_at": "2026-12-26T14:36:27+00:00",
-    "invocation_id": "96a0f495a5be4275b1029df267dd7322",
+    "generated_at": "2026-12-26T15:49:57+00:00",
+    "invocation_id": "4e046b0617d240b3807778abc50c0131",
     "effective_query": "subject_index < 3",
     "projection": null,
     "timings": {
       "schema": 0,
       "extractors": {},
       "sections": {
-        "verdict": 0.0003066211938858032,
-        "overview": 0.0009440332651138306,
-        "data_volume": 0.0022060275077819824,
-        "study_overview": 0.5193468183279037,
-        "sensor3d": 0.0003084540367126465,
-        "events": 0.009475767612457275,
-        "evoked": 7.212162017822266e-06,
-        "decoding": 3.904104232788086e-06,
-        "drop_grid": 5.319714546203613e-06,
-        "encoding": 4.500150680541992e-06,
-        "connectivity": 4.32133674621582e-06,
-        "config": 0.009776458144187927,
-        "runtime": 0.0002614259719848633
+        "verdict": 0.0002787858247756958,
+        "overview": 0.0008084774017333984,
+        "data_volume": 0.0018707364797592163,
+        "study_overview": 0.42673929035663605,
+        "sensor3d": 0.00027483701705932617,
+        "events": 0.008842498064041138,
+        "evoked": 4.425644874572754e-06,
+        "decoding": 3.0994415283203125e-06,
+        "drop_grid": 3.069639205932617e-06,
+        "encoding": 2.726912498474121e-06,
+        "connectivity": 3.5017728805541992e-06,
+        "config": 0.00932188332080841,
+        "runtime": 0.00021038949489593506
       },
       "subject_compute": {},
       "extractor_prepare": {},
       "cluster": "auto",
       "mode": "cached",
-      "recorded_at": "2026-12-26T14:36:27+00:00",
+      "recorded_at": "2026-12-26T15:49:57+00:00",
       "context": {
         "study": "BidsFnirs",
         "task": null,
@@ -259,19 +260,19 @@
         "cluster": "auto",
         "analysis": "fc8fb4dca69ab045637754c48f7991ed0c531f1d47f40843681b5c92c72b42e8"
       },
-      "total_s": 4.92643815279007,
-      "accounted_s": 4.683447301387787,
-      "overhead_s": 0.24299085140228271,
+      "total_s": 1.0022821873426437,
+      "accounted_s": 0.8490515798330307,
+      "overhead_s": 0.15323060750961304,
       "phases": {
-        "events loading (Study.run)": 0.596879854798317,
-        "events url map": 3.4622036665678024,
-        "figures build": 0.0033407360315322876,
-        "verdict": 0.0005283951759338379,
-        "report + figures": 0.6204946488142014
+        "events loading (Study.run)": 0.2435111403465271,
+        "events url map": 0.07814034819602966,
+        "figures build": 0.002368435263633728,
+        "verdict": 0.0004291534423828125,
+        "report + figures": 0.5246025025844574
       },
       "steps": {}
     },
-    "single_file_report": "bidsfnirs/bidsfnirs_light_20261226T143627Z_validation.single.html"
+    "single_file_report": "bidsfnirs/bidsfnirs_light_20261226T154957Z_validation.single.html"
   },
   "failures": []
 }
