@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Cognitive Fatigue (Varandas et al., 2025)",
-  "description": "BIDS-NIRS conversion of the fNIRS recordings from the public Cognitive Fatigue release. Ten participants wore a wearable two-channel PLUX biosignalsplux fNIRS sensor (red and infrared light, 100 Hz) over frontal sites (AF7/AF8) while performing tasks designed to induce cognitive fatigue, including an ECG lesson, Corsi block-tapping and concentration tasks. The data are stored as continuous-wave amplitude SNIRF files, totaling about 11.6 hours.",
-  "methods_description": "Physiological signals were recorded with biosignalsplux devices (PLUX Wireless Biosignals, Lisbon) at 100 Hz. The fNIRS sensor measured raw red (660 nm) and infrared (860 nm) light intensity at two sites. Source text tables were converted to SNIRF 1.1 without filtering, resampling or rescaling.",
+  "description": "This BIDS-NIRS dataset contains the raw fNIRS subset of the Cognitive Fatigue release. It comprises 10 continuous SNIRF recordings from 10 participants, with four light-intensity channels over two frontal sites sampled at 100 Hz (about 11.6 hours in total). Recordings span a protocol with a digital lesson, Corsi block tasks, concentration tests and baseline periods, and are intended for studying cognitive fatigue.",
+  "methods_description": "PLUX biosignalsplux devices recorded two frontal sites (AF7/AF8 in the source, near F7/F8) with red (660 nm) and infrared (860 nm) measurements at 100 Hz. Intensity columns were stored as continuous-wave amplitude channels without filtering, resampling, scaling or conversion to haemoglobin concentration. No event markers are included.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -25,16 +25,16 @@
       "term": "cognitive fatigue"
     },
     {
+      "term": "near-infrared spectroscopy"
+    },
+    {
       "term": "wearable sensors"
     },
     {
-      "term": "SNIRF"
+      "term": "Corsi block task"
     },
     {
       "term": "prefrontal cortex"
-    },
-    {
-      "term": "biosignals"
     }
   ],
   "related_identifiers": [
@@ -89,5 +89,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "f2a0b7604e0cc8e8b26629cee214122d17c6d16195ce70d99529957e5b08bc07"
+  "source_hash": "debb8096cf139312f71e4ab6505eff92b3009f900ee247f4e7c671236d583f3d"
 }
