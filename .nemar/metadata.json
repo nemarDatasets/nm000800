@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Cognitive Fatigue (Varandas et al., 2025)",
-  "description": "This BIDS-NIRS dataset contains the raw fNIRS subset of the Cognitive Fatigue release. It comprises 10 continuous SNIRF recordings from 10 participants, with four light-intensity channels over two frontal sites sampled at 100 Hz (about 11.6 hours in total). Recordings span a protocol with a digital lesson, Corsi block tasks, concentration tests and baseline periods, and are intended for studying cognitive fatigue.",
-  "methods_description": "PLUX biosignalsplux devices recorded two frontal sites (AF7/AF8 in the source, near F7/F8) with red (660 nm) and infrared (860 nm) measurements at 100 Hz. Intensity columns were stored as continuous-wave amplitude channels without filtering, resampling, scaling or conversion to haemoglobin concentration. No event markers are included.",
+  "description": "A BIDS-NIRS conversion of the raw fNIRS subset of the Cognitive Fatigue dataset. It contains 10 continuous SNIRF recordings from 10 participants, each with 4 light-intensity channels at 100 Hz from two frontal sites, totaling about 11.6 hours. Participants completed a protocol of a digital lesson, Corsi block tasks, and concentration tests, intended for cognitive fatigue research. Other modalities in the original release (EEG, ECG, etc.) were not converted.",
+  "methods_description": "PLUX biosignalsplux devices recorded two frontal sites (around F7/F8) with red (660 nm) and infrared (860 nm) measurements at 100 Hz. Raw continuous-wave intensity was stored in SNIRF without filtering, resampling, or conversion to haemoglobin concentration. The protocol included a digital lesson, three Corsi block task repetitions, two concentration tests and baseline periods.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -25,16 +25,19 @@
       "term": "cognitive fatigue"
     },
     {
-      "term": "near-infrared spectroscopy"
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     },
     {
-      "term": "wearable sensors"
+      "term": "prefrontal cortex"
     },
     {
       "term": "Corsi block task"
     },
     {
-      "term": "prefrontal cortex"
+      "term": "wearable sensors"
     }
   ],
   "related_identifiers": [
@@ -89,5 +92,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "debb8096cf139312f71e4ab6505eff92b3009f900ee247f4e7c671236d583f3d"
+  "source_hash": "76704186b07b14a84e64c4d5804612fcdaa13dbf4fa7af61a96bf574608caa1a"
 }
