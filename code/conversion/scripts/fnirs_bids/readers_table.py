@@ -57,7 +57,12 @@ def _read_csv(path, cfg):
     else:
         lines = lines[int(cfg.get('skiprows', 0)):]
     sep = cfg.get('sep') or _sniff('\n'.join(lines))
-    if sep == ' ':
+    if sep == ' ' and cfg.get('preserve_empty_fields'):
+        # Empty AF7 or AF8 measurements occupy individual fields in this export.
+        rows = [line.split(' ') for line in lines if line.strip()]
+        if not rows or any(len(row) != len(rows[0]) for row in rows):
+            raise ValueError('Inconsistent field count in space-delimited signal table')
+    elif sep == ' ':
         rows = [l.split() for l in lines if l.strip()]
     else:
         rows = [r for r in csv.reader(io.StringIO('\n'.join(lines)), delimiter=sep) if any(x.strip() for x in r)]

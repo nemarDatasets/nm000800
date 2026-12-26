@@ -17,9 +17,9 @@
   "GeneratedBy": [
     {
       "Name": "fNIRS BIDS converter",
-      "Version": "c23d9f42a1",
+      "Version": "1.0.28",
       "CodeURL": "https://github.com/nemarDatasets/nm000800/tree/main/code",
-      "Description": "Conversion of the public release to BIDS-NIRS"
+      "Description": "BIDS-NIRS conversion based on c23d9f42a1 with a correction for empty fields in space-delimited tables."
     }
   ],
   "SourceDatasets": [
@@ -36,5 +36,5 @@
   "EthicsApprovals": [
     "The study was conducted according to the guidelines of the Declaration of Helsinki, and approved by the Ethics Committee of NOVA University of Lisbon (approved on the 7 June 2021)."
   ],
-  "Version": "1.0.27"
+  "Version": "1.0.28"
 }

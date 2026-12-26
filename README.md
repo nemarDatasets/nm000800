@@ -14,9 +14,13 @@ Please cite the original dataset and the [Cognitive Lab data descriptor](https:/
 
 ## Scope and task
 
-Of the 171 files listed for version 3, all 10 fNIRS signal tables were converted and the participant table supplied age and sex. The other 160 files were not converted. This copy excludes EEG, ECG, skin conductance, respiration, accelerometry, push-button data, keyboard and mouse activity, screenshots and task results. The original files are available from Figshare. Earlier commits included source files with absolute timestamps. The current tree contains no `sourcedata/` directory.
+Of the 171 files listed for version 3, all 10 fNIRS signal tables were converted and the participant table supplied age and sex. The other 160 files were not converted. This copy excludes EEG, ECG, skin conductance, respiration, accelerometry, push-button data, keyboard and mouse activity, screenshots and task results. The 160 excluded files include 30 hidden desktop metadata entries. The source description says one participant was omitted for insufficient recording duration. The released participant table nevertheless has ten entries and the release contains ten corresponding fNIRS files. This conversion follows the files and does not exclude an additional participant.
 
-The label `task-cognitivefatigue` covers the full protocol, including a digital lesson, three repetitions of the Corsi block task, two repetitions of a concentration test and baseline periods. The fNIRS tables have no event markers. Timing information from separate push-button files was not mapped to BIDS events, so the runs have no event tables.
+## Timing and file history
+
+The current tree has 145 tracked files, including ten SNIRF recordings and no source tables. An earlier revision included 131 annex pointers under `sourcedata/`, including ten for the original fNIRS tables. Those tables contain absolute Unix timestamps wherever the Timestamp field is populated. Removing the directory from the current tree left the earlier pointers in Git history. The SNIRF files store elapsed seconds and use `unknown` for MeasurementDate and MeasurementTime.
+
+The label `task-cognitivefatigue` covers the full protocol, including a digital lesson, three repetitions of the Corsi block task, two repetitions of a concentration test and baseline periods. Figshare notes that the initial baseline is not explicitly present in the dataset. The fNIRS tables have no event markers. Timing information from separate push-button files was not mapped to BIDS events, so the runs have no event tables.
 
 ## Acquisition and conversion
 
@@ -26,7 +30,7 @@ The converter stored the four intensity columns as continuous-wave amplitude cha
 
 ## Signal limitations
 
-All 10 recordings contain missing values. Of 4,162,064 rows, 276 lack at least one intensity value (10 to 69 rows per recording). These gaps account for 705 NaNs across 16,648,256 values. The conversion retained the rows without interpolation. Handle missing values before filtering.
+All 10 recordings contain missing values. Of 4,162,064 rows, 276 lack at least one intensity value (10 to 69 rows per recording). These gaps account for 552 NaNs across 16,648,256 values. On 153 rows, the timestamp and both AF7 fields are empty. On 123 rows, both AF8 fields are empty. An earlier parser collapsed consecutive spaces and misassigned AF8 values on the first group of rows. The corrected parser preserves empty columns and retains all rows without interpolation. Handle missing values before filtering.
 
 Three recordings contain zero or negative intensities in 11 of the 40 channel series. Their cause is uncertain. A logarithmic optical-density conversion is undefined at these samples.
 
@@ -34,7 +38,7 @@ Three recordings contain zero or negative intensities in 11 of the 40 channel se
 
 - `sub-01/` through `sub-10/` each contain a `nirs/` directory with 1 SNIRF file, its acquisition sidecar, channel and optode tables and a coordinate-system sidecar.
 - `participants.tsv` lists participant IDs, age in years and sex. `participants.json` defines all three columns.
-- `code/conversion/run.sh` reproduces the conversion after a separate download of the release. See `code/README` for the scripts and checks and `code/processing/README` for the optional analysis pipeline.
+- `code/conversion/run.sh` runs the signal conversion after a separate download of the release. See `code/README` for the scripts and checks and `code/processing/README` for the optional analysis pipeline. The reports under `code/qc/` and `code/review/` describe the earlier conversion.
 - `derivatives/neuralreport/` contains a QC report in HTML, a JSON summary, a README and a dataset description.
 
 ## Ethics

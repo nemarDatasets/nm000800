@@ -4,6 +4,7 @@
  "table": {
   "kind": "csv",
   "sep": " ",
+  "preserve_empty_fields": true,
   "skiprows": 0,
   "header": true,
   "time_col": null,
