@@ -1,3 +1,7 @@
+1.0.25	2026-12-26
+	- Pinned the Figshare URL to release 3 and clarified the registry title, fNIRS subset, timing and signal limitations in README.md.
+	- Removed unrelated repository examples and local references from the code snapshot and report text.
+
 1.0.24	2026-12-25
 	- README.md states that all 10 recordings contain missing samples (NaN) where rows of the source text files are incomplete, with counts.
 	- No recording or channel file changed.
@@ -10,7 +14,7 @@
 	- No recording or channel file changed.
 
 1.0.22	2026-12-22
-  - 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.
+	- 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.
 	- README.md attributes the ethics statement to its actual source, Varandas et al., Sensors 2022 (doi:10.3390/s22114010).
 	- README.md and sourcedata/README state that the original fNIRS text files in sourcedata/ contain exact recording timestamps.
 

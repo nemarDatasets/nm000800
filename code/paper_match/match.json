@@ -1,12 +1,9 @@
 {
- "nm": "nm000800",
  "written_utc": "2026-11-08T16:54:29Z",
  "matched_against": {
-  "repo": "nemarDatasets/nm000800",
   "branch": "main",
   "sha": "2973f2b081fc73d0b28d2ac3a2adbd7c234d32e5",
   "commit_date": "2026-11-05T16:17:02+00:00",
-  "commit_subject": "Update NEMAR metadata (pipeline: validated) [skip ci]",
   "cloned_utc": "2026-11-08T15:27:19Z",
   "method": "fresh git clone --depth 1 --filter=blob:limit=2m of main (text files only), read-only"
  },
@@ -16,13 +13,10 @@
   "title": "Cognitive Lab: A dataset of biosignals and HCI features for cognitive process investigation",
   "source_kind": "Elsevier Article Retrieval API (TDM, matching only)",
   "source_url": "https://api.elsevier.com/content/article/doi/10.1016/j.cmpb.2025.108863?view=FULL",
-  "indexed_text": "text/nm000800__0.txt",
   "kind": "paper",
   "first_author": "Inês Silveira",
   "year": 2025,
-  "licence_of_this_copy": "tdm-only",
-  "plain_text": "text/nm000800.txt",
-  "meta": "text/paper-metadata.json"
+  "licence_of_this_copy": "tdm-only"
  },
  "association": {
   "verdict": "confirmed",
@@ -33,7 +27,7 @@
     "deposit": "ReferencesAndLinks doi:10.6084/m9.figshare.28188143.v3 and doi:10.1016/j.cmpb.2025.108863",
     "quote": "Dataset 2 includes data from 10 participants engaged in a digital lesson, complemented by Corsi block-tapping and concentration tasks, to evaluate cognitive fatigue.",
     "location": "Methods:",
-    "source": "https://api.elsevier.com/content/article/doi/10.1016/j.cmpb.2025.108863?view=FULL [Elsevier Article Retrieval API (TDM, matching only); paper doi:10.1016/j.cmpb.2025.108863; Methods:, paragraph 50 of text/nm000800__0.txt]"
+    "source": "https://api.elsevier.com/content/article/doi/10.1016/j.cmpb.2025.108863?view=FULL [Elsevier Article Retrieval API (TDM, matching only); paper doi:10.1016/j.cmpb.2025.108863; Methods:, paragraph 50]"
    },
    {
     "what": "N",
@@ -41,7 +35,7 @@
     "deposit": "10 sub-* folders",
     "quote": "A data sample of 10 volunteer participants (4 females) aged between 22 and 48 years old (M = 28.2, SD = 7.6) took part in this study.",
     "location": "3. Materials and Methods > 3.2. Sample Description",
-    "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9183003/fullTextXML [Europe PMC fullTextXML; paper doi:10.3390/s22114010; 3. Materials and Methods > 3.2. Sample Description, paragraph 28 of text/nm000800__1.txt]"
+    "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9183003/fullTextXML [Europe PMC fullTextXML; paper doi:10.3390/s22114010; 3. Materials and Methods > 3.2. Sample Description, paragraph 28]"
    },
    {
     "what": "task",
@@ -49,7 +43,7 @@
     "deposit": "TaskName cognitivefatigue",
     "quote": "Then, the participants solved three repetitions of the Corsi-Block task and, finally, they solved the two repetitions of the concentration task.",
     "location": "3. Materials and Methods > 3.3. Data Acquisition Procedure",
-    "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9183003/fullTextXML [Europe PMC fullTextXML; paper doi:10.3390/s22114010; 3. Materials and Methods > 3.3. Data Acquisition Procedure, paragraph 33 of text/nm000800__1.txt]"
+    "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9183003/fullTextXML [Europe PMC fullTextXML; paper doi:10.3390/s22114010; 3. Materials and Methods > 3.3. Data Acquisition Procedure, paragraph 33]"
    },
    {
     "what": "device",
@@ -57,7 +51,7 @@
     "deposit": "100 Hz, 660/860 nominal, 2 src, 2 det, 2 pairs",
     "quote": "using two biosignalsplux devices from PLUX Wireless Biosignals, Lisbon, Portugal, with a sampling frequency of 100 Hz and a resolution of 16 bits",
     "location": "3. Materials and Methods > 3.1. Data Acquisition",
-    "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9183003/fullTextXML [Europe PMC fullTextXML; paper doi:10.3390/s22114010; 3. Materials and Methods > 3.1. Data Acquisition, paragraph 25 of text/nm000800__1.txt]"
+    "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9183003/fullTextXML [Europe PMC fullTextXML; paper doi:10.3390/s22114010; 3. Materials and Methods > 3.1. Data Acquisition, paragraph 25]"
    },
    {
     "what": "authors",
@@ -80,7 +74,7 @@
     "value": "PLUX Wireless Biosignals",
     "quote": "using two biosignalsplux devices from PLUX Wireless Biosignals, Lisbon, Portugal, with a sampling frequency of 100 Hz and a resolution of 16 bits",
     "location": "3. Materials and Methods > 3.1. Data Acquisition",
-    "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9183003/fullTextXML [Europe PMC fullTextXML; paper doi:10.3390/s22114010; 3. Materials and Methods > 3.1. Data Acquisition, paragraph 25 of text/nm000800__1.txt]"
+    "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9183003/fullTextXML [Europe PMC fullTextXML; paper doi:10.3390/s22114010; 3. Materials and Methods > 3.1. Data Acquisition, paragraph 25]"
    },
    "verdict": "fill"
   },
@@ -91,7 +85,7 @@
     "value": "biosignalsplux (wearable 2-channel fNIRS sensor)",
     "quote": "using two biosignalsplux devices from PLUX Wireless Biosignals, Lisbon, Portugal || Thus, we employed the 2-channel fNIRS around the F7 and F8 positions of the standard 10–20 system of the EEG.",
     "location": "3. Materials and Methods > 3.1. Data Acquisition",
-    "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9183003/fullTextXML [Europe PMC fullTextXML; paper doi:10.3390/s22114010; 3. Materials and Methods > 3.1. Data Acquisition, paragraph 25 of text/nm000800__1.txt] ; https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9183003/fullTextXML [Europe PMC fullTextXML; paper doi:10.3390/s22114010; 3. Materials and Methods > 3.1. Data Acquisition, paragraph 26 of text/nm000800__1.txt]"
+    "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9183003/fullTextXML [Europe PMC fullTextXML; paper doi:10.3390/s22114010; 3. Materials and Methods > 3.1. Data Acquisition, paragraph 25] ; https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9183003/fullTextXML [Europe PMC fullTextXML; paper doi:10.3390/s22114010; 3. Materials and Methods > 3.1. Data Acquisition, paragraph 26]"
    },
    "verdict": "fill"
   },
@@ -105,7 +99,7 @@
     "value": 100,
     "quote": "using two biosignalsplux devices from PLUX Wireless Biosignals, Lisbon, Portugal, with a sampling frequency of 100 Hz and a resolution of 16 bits",
     "location": "3. Materials and Methods > 3.1. Data Acquisition",
-    "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9183003/fullTextXML [Europe PMC fullTextXML; paper doi:10.3390/s22114010; 3. Materials and Methods > 3.1. Data Acquisition, paragraph 25 of text/nm000800__1.txt]"
+    "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9183003/fullTextXML [Europe PMC fullTextXML; paper doi:10.3390/s22114010; 3. Materials and Methods > 3.1. Data Acquisition, paragraph 25]"
    },
    "verdict": "agree"
   },
@@ -125,7 +119,7 @@
     ],
     "quote": "Given that the wavelengths of the emitters used in this work were 660 nm (λ1) and 860 nm (λ2)",
     "location": "3. Materials and Methods > 3.4. Signal Processing",
-    "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9183003/fullTextXML [Europe PMC fullTextXML; paper doi:10.3390/s22114010; 3. Materials and Methods > 3.4. Signal Processing, paragraph 36 of text/nm000800__1.txt]"
+    "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9183003/fullTextXML [Europe PMC fullTextXML; paper doi:10.3390/s22114010; 3. Materials and Methods > 3.4. Signal Processing, paragraph 36]"
    },
    "verdict": "agree"
   },
@@ -136,7 +130,7 @@
     "value": 20,
     "quote": "There, d represents the emitter-detector distance, which in this case is 2 cm",
     "location": "3. Materials and Methods > 3.4. Signal Processing",
-    "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9183003/fullTextXML [Europe PMC fullTextXML; paper doi:10.3390/s22114010; 3. Materials and Methods > 3.4. Signal Processing, paragraph 35 of text/nm000800__1.txt]"
+    "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9183003/fullTextXML [Europe PMC fullTextXML; paper doi:10.3390/s22114010; 3. Materials and Methods > 3.4. Signal Processing, paragraph 35]"
    },
    "verdict": "fill"
   },
@@ -150,7 +144,7 @@
     "value": 2,
     "quote": "Thus, we employed the 2-channel fNIRS around the F7 and F8 positions of the standard 10–20 system of the EEG.",
     "location": "3. Materials and Methods > 3.1. Data Acquisition",
-    "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9183003/fullTextXML [Europe PMC fullTextXML; paper doi:10.3390/s22114010; 3. Materials and Methods > 3.1. Data Acquisition, paragraph 26 of text/nm000800__1.txt]"
+    "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9183003/fullTextXML [Europe PMC fullTextXML; paper doi:10.3390/s22114010; 3. Materials and Methods > 3.1. Data Acquisition, paragraph 26]"
    },
    "verdict": "agree"
   },
@@ -164,7 +158,7 @@
     "value": "10-20",
     "quote": "Thus, we employed the 2-channel fNIRS around the F7 and F8 positions of the standard 10–20 system of the EEG.",
     "location": "3. Materials and Methods > 3.1. Data Acquisition",
-    "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9183003/fullTextXML [Europe PMC fullTextXML; paper doi:10.3390/s22114010; 3. Materials and Methods > 3.1. Data Acquisition, paragraph 26 of text/nm000800__1.txt]"
+    "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9183003/fullTextXML [Europe PMC fullTextXML; paper doi:10.3390/s22114010; 3. Materials and Methods > 3.1. Data Acquisition, paragraph 26]"
    },
    "verdict": "fill"
   },
@@ -178,7 +172,7 @@
     ],
     "quote": "Thus, we employed the 2-channel fNIRS around the F7 and F8 positions of the standard 10–20 system of the EEG.",
     "location": "3. Materials and Methods > 3.1. Data Acquisition",
-    "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9183003/fullTextXML [Europe PMC fullTextXML; paper doi:10.3390/s22114010; 3. Materials and Methods > 3.1. Data Acquisition, paragraph 26 of text/nm000800__1.txt]"
+    "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9183003/fullTextXML [Europe PMC fullTextXML; paper doi:10.3390/s22114010; 3. Materials and Methods > 3.1. Data Acquisition, paragraph 26]"
    },
    "verdict": "fill"
   },
@@ -191,7 +185,7 @@
     ],
     "quote": "EEG and fNIRS positioned around the F7 and F8 of the 10–20 system (dorsolateral prefrontal cortex is often used to assess CW and fatigue as well as cognitive states)",
     "location": "record > description (Abstract)",
-    "source": "https://api.datacite.org/dois/10.6084%2Fm9.figshare.28188143.v3 [repository record (DataCite / repository API + attached release documents); paper doi:10.6084/m9.figshare.28188143.v3; record > description (Abstract), paragraph 4 of text/nm000800__9.txt]"
+    "source": "https://api.datacite.org/dois/10.6084%2Fm9.figshare.28188143.v3 [repository record (DataCite / repository API + attached release documents); paper doi:10.6084/m9.figshare.28188143.v3; record > description (Abstract), paragraph 4]"
    },
    "verdict": "fill"
   },
@@ -205,7 +199,7 @@
     "value": 10,
     "quote": "A data sample of 10 volunteer participants (4 females) aged between 22 and 48 years old (M = 28.2, SD = 7.6) took part in this study.",
     "location": "3. Materials and Methods > 3.2. Sample Description",
-    "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9183003/fullTextXML [Europe PMC fullTextXML; paper doi:10.3390/s22114010; 3. Materials and Methods > 3.2. Sample Description, paragraph 28 of text/nm000800__1.txt]"
+    "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9183003/fullTextXML [Europe PMC fullTextXML; paper doi:10.3390/s22114010; 3. Materials and Methods > 3.2. Sample Description, paragraph 28]"
    },
    "verdict": "agree",
    "note": "the figshare record adds that the data of one participant were omitted for insufficient acquisition duration"
@@ -217,7 +211,7 @@
     "value": 28.2,
     "quote": "A data sample of 10 volunteer participants (4 females) aged between 22 and 48 years old (M = 28.2, SD = 7.6) took part in this study.",
     "location": "3. Materials and Methods > 3.2. Sample Description",
-    "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9183003/fullTextXML [Europe PMC fullTextXML; paper doi:10.3390/s22114010; 3. Materials and Methods > 3.2. Sample Description, paragraph 28 of text/nm000800__1.txt]"
+    "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9183003/fullTextXML [Europe PMC fullTextXML; paper doi:10.3390/s22114010; 3. Materials and Methods > 3.2. Sample Description, paragraph 28]"
    },
    "verdict": "fill"
   },
@@ -228,7 +222,7 @@
     "value": 7.6,
     "quote": "A data sample of 10 volunteer participants (4 females) aged between 22 and 48 years old (M = 28.2, SD = 7.6) took part in this study.",
     "location": "3. Materials and Methods > 3.2. Sample Description",
-    "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9183003/fullTextXML [Europe PMC fullTextXML; paper doi:10.3390/s22114010; 3. Materials and Methods > 3.2. Sample Description, paragraph 28 of text/nm000800__1.txt]"
+    "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9183003/fullTextXML [Europe PMC fullTextXML; paper doi:10.3390/s22114010; 3. Materials and Methods > 3.2. Sample Description, paragraph 28]"
    },
    "verdict": "fill"
   },
@@ -242,7 +236,7 @@
     ],
     "quote": "A data sample of 10 volunteer participants (4 females) aged between 22 and 48 years old (M = 28.2, SD = 7.6) took part in this study.",
     "location": "3. Materials and Methods > 3.2. Sample Description",
-    "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9183003/fullTextXML [Europe PMC fullTextXML; paper doi:10.3390/s22114010; 3. Materials and Methods > 3.2. Sample Description, paragraph 28 of text/nm000800__1.txt]"
+    "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9183003/fullTextXML [Europe PMC fullTextXML; paper doi:10.3390/s22114010; 3. Materials and Methods > 3.2. Sample Description, paragraph 28]"
    },
    "verdict": "fill"
   },
@@ -253,7 +247,7 @@
     "value": "years",
     "quote": "aged between 22 and 48 years old (M = 28.2, SD = 7.6)",
     "location": "3. Materials and Methods > 3.2. Sample Description",
-    "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9183003/fullTextXML [Europe PMC fullTextXML; paper doi:10.3390/s22114010; 3. Materials and Methods > 3.2. Sample Description, paragraph 28 of text/nm000800__1.txt]"
+    "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9183003/fullTextXML [Europe PMC fullTextXML; paper doi:10.3390/s22114010; 3. Materials and Methods > 3.2. Sample Description, paragraph 28]"
    },
    "verdict": "fill"
   },
@@ -264,7 +258,7 @@
     "value": "adults",
     "quote": "A data sample of 10 volunteer participants (4 females) aged between 22 and 48 years old",
     "location": "3. Materials and Methods > 3.2. Sample Description",
-    "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9183003/fullTextXML [Europe PMC fullTextXML; paper doi:10.3390/s22114010; 3. Materials and Methods > 3.2. Sample Description, paragraph 28 of text/nm000800__1.txt]"
+    "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9183003/fullTextXML [Europe PMC fullTextXML; paper doi:10.3390/s22114010; 3. Materials and Methods > 3.2. Sample Description, paragraph 28]"
    },
    "verdict": "fill"
   }
@@ -274,14 +268,14 @@
    "value": "Ethics Committee of NOVA University of Lisbon",
    "quote": null,
    "location": "back > Institutional Review Board Statement",
-   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9183003/fullTextXML [Europe PMC fullTextXML; paper doi:10.3390/s22114010; back > Institutional Review Board Statement, paragraph 66 of text/nm000800__1.txt]"
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9183003/fullTextXML [Europe PMC fullTextXML; paper doi:10.3390/s22114010; back > Institutional Review Board Statement, paragraph 66]"
   },
   "protocol_number": null,
   "consent": {
    "value": "written informed consent before participation",
    "quote": "Written informed consent was obtained before participating and all Ethical Procedures approved by the Ethics Committee of NOVA University of Lisbon were thoroughly followed.",
    "location": "3. Materials and Methods > 3.2. Sample Description",
-   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9183003/fullTextXML [Europe PMC fullTextXML; paper doi:10.3390/s22114010; 3. Materials and Methods > 3.2. Sample Description, paragraph 28 of text/nm000800__1.txt]"
+   "source": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC9183003/fullTextXML [Europe PMC fullTextXML; paper doi:10.3390/s22114010; 3. Materials and Methods > 3.2. Sample Description, paragraph 28]"
   }
  },
  "name_check": {
