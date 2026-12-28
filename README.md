@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm000800-blue)](https://doi.org/10.82901/nemar.nm000800)
+
 # Cognitive Fatigue (Varandas et al., 2025)
 
 This BIDS-NIRS dataset contains the raw fNIRS subset of *Cognitive Fatigue*. It includes 10 continuous SNIRF recordings from 10 participants, one run per person. Each recording has 4 light-intensity channels sampled at 100 Hz. Together they span 11.561 hours.
