@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Cognitive Fatigue (Varandas et al., 2025)",
-  "description": "This BIDS-NIRS dataset contains raw fNIRS recordings from 10 participants performing a cognitive fatigue protocol. The protocol included a digital lesson, repeated Corsi block tasks, concentration tests and baseline periods. Each recording has four light-intensity channels (red 660 nm and infrared 860 nm at two frontal sites) sampled at 100 Hz, totalling about 11.5 hours. The data are a subset of the Cognitive Fatigue release and were converted to SNIRF.",
-  "methods_description": "Data were recorded with PLUX Wireless Biosignals biosignalsplux devices at two frontal sites near F7/F8 (source columns AF7/AF8), with an emitter-to-detector distance of 2 cm. Continuous-wave intensity was recorded at 660 nm and 860 nm at 100 Hz. The converter stored the raw intensities in SNIRF without filtering, resampling or conversion to haemoglobin concentrations.",
+  "description": "This BIDS-NIRS dataset provides raw fNIRS recordings from 10 participants performing a cognitive fatigue protocol. The protocol included a digital lesson, repeated Corsi block tasks and concentration tests, and baseline periods. Each recording has four light-intensity channels (red 660 nm and infrared 860 nm at two frontal sites) sampled at 100 Hz, totalling about 11.6 hours. It is a converted subset of the Cognitive Fatigue release on figshare.",
+  "methods_description": "Data were recorded with PLUX Wireless Biosignals biosignalsplux devices at two frontal sites near F7/F8 (source columns AF7 and AF8), with a 2 cm emitter-detector distance. Each site has red (660 nm) and infrared (860 nm) channels sampled at 100 Hz. The source tables were converted to SNIRF as continuous-wave amplitude channels, with no filtering, resampling, or conversion to haemoglobin concentrations.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -30,13 +30,13 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     },
     {
-      "term": "wearable sensors"
-    },
-    {
       "term": "Corsi block task"
     },
     {
-      "term": "SNIRF"
+      "term": "wearable sensors"
+    },
+    {
+      "term": "BIDS-NIRS"
     }
   ],
   "related_identifiers": [
@@ -78,7 +78,7 @@
     "nirs"
   ],
   "sizes": [
-    "477 MB (32 files)"
+    "159 MB (11 files)"
   ],
   "formats": [
     ".html",
@@ -91,5 +91,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "b63f7bbeead9a9ae13d70d53cfd460473907ffaf725dad19ef11ca77a4f8bfbd"
+  "source_hash": "c305c84e2ae7f4114e6cd7367ade585e20655eb53f58c5037190f4272497251c"
 }
