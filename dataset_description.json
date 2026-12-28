@@ -36,5 +36,6 @@
   "EthicsApprovals": [
     "The study was conducted according to the guidelines of the Declaration of Helsinki, and approved by the Ethics Committee of NOVA University of Lisbon (approved on the 7 June 2021)."
   ],
-  "Version": "1.0.29"
+  "Version": "1.0.29",
+  "DatasetDOI": "10.82901/nemar.nm000800"
 }
